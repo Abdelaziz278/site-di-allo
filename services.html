@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | DI'ALLO Conciergerie</title>
+<meta name="description" content="Transferts et chauffeur, hébergement, activités et excursions, séjours sur mesure, groupes, voyages d'affaires et achats à distance au Maroc.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="DI'ALLO Conciergerie — accueil"><img src="img/logo-clair.png" alt="DI'ALLO Conciergerie" width="1112" height="248"></a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <div class="links" id="links">
+        <a href="index.html" data-page="accueil" data-i18n="nav.accueil">Accueil</a>
+        <a href="services.html" data-page="services" class="actif" aria-current="page" data-i18n="nav.services">Services</a>
+        <a href="galerie.html" data-page="galerie" data-i18n="nav.galerie">Galerie</a>
+        <a href="blog.html" data-page="blog" data-i18n="nav.blog">Blog</a>
+        <a href="apropos.html" data-page="apropos" data-i18n="nav.apropos">À propos</a>
+        <a href="contact.html" data-page="contact" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="lang" role="group" aria-label="Langue / Language">
+        <button type="button" id="lang-fr" aria-pressed="true">FR</button>
+        <button type="button" id="lang-en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="links">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span class="sr-only" data-i18n="nav.menu">Menu</span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <img class="bg" src="img/souk-marrakech.webp" alt="">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="ps.eyebrow">Nos services</p>
+      <h1 data-i18n="ps.title">Vous choisissez ce dont vous avez besoin. Nous coordonnons le reste.</h1>
+      <p class="sub" data-i18n="ps.lead">Transferts, hébergement, activités, itinéraires sur mesure : chaque service se réserve seul ou se combine en un séjour complet.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="grille-svc">
+        <article class="carte-svc" tabindex="0" aria-labelledby="sv1-t">
+          <img src="img/svc-transferts.webp" alt="" loading="lazy" width="720" height="900">
+          <span class="num">01</span>
+          <div class="face">
+            <h3 id="sv1-t" data-i18n="sv1.t">Transferts et chauffeur</h3>
+            <span class="indice" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span>
+          </div>
+          <div class="volet">
+            <h3 data-i18n="sv1.t">Transferts et chauffeur</h3>
+            <p data-i18n="sv1.d">Un chauffeur vous attend à l'aéroport, même tard le soir. Déplacements en ville, entre les villes et pour vos excursions.</p>
+            <a class="lien-or" href="contact.html#devis" data-i18n="svc.cta">Demander un devis →</a>
+          </div>
+        </article>
+        <article class="carte-svc" tabindex="0" aria-labelledby="sv9-t">
+          <img src="img/svc-location.webp" alt="" loading="lazy" width="720" height="900">
+          <span class="num">02</span>
+          <div class="face">
+            <h3 id="sv9-t" data-i18n="sv9.t">Location de voiture</h3>
+            <span class="indice" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span>
+          </div>
+          <div class="volet">
+            <h3 data-i18n="sv9.t">Location de voiture</h3>
+            <p data-i18n="sv9.d">Citadine, SUV ou monospace : nous réservons le véhicule adapté à votre groupe, remis à l'aéroport ou à votre hébergement, pour circuler librement pendant votre séjour.</p>
+            <a class="lien-or" href="contact.html#devis" data-i18n="svc.cta">Demander un devis →</a>
+          </div>
+        </article>
+        <article class="carte-svc" tabindex="0" aria-labelledby="sv2-t">
+          <img src="img/svc-hebergement.webp" alt="" loading="lazy" width="720" height="900">
+          <span class="num">03</span>
+          <div class="face">
+            <h3 id="sv2-t" data-i18n="sv2.t">Hébergement</h3>
+            <span class="indice" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span>
+          </div>
+          <div class="volet">
+            <h3 data-i18n="sv2.t">Hébergement</h3>
+            <p data-i18n="sv2.d">Hôtel, appart-hôtel, appartement, riad ou villa : un logement adapté à votre groupe, à votre budget et au bon quartier.</p>
+            <a class="lien-or" href="contact.html#devis" data-i18n="svc.cta">Demander un devis →</a>
+          </div>
+        </article>
+        <article class="carte-svc" tabindex="0" aria-labelledby="sv3-t">
+          <img src="img/svc-activites.webp" alt="" loading="lazy" width="720" height="900">
+          <span class="num">04</span>
+          <div class="face">
+            <h3 id="sv3-t" data-i18n="sv3.t">Activités et excursions</h3>
+            <span class="indice" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span>
+          </div>
+          <div class="volet">
+            <h3 data-i18n="sv3.t">Activités et excursions</h3>
+            <p data-i18n="sv3.d">Désert d'Agafay, vallée de l'Ourika, montgolfière, hammam, quad, sortie en bateau à Agadir… à votre rythme.</p>
+            <a class="lien-or" href="contact.html#devis" data-i18n="svc.cta">Demander un devis →</a>
+          </div>
+        </article>
+        <article class="carte-svc" tabindex="0" aria-labelledby="sv4-t">
+          <img src="img/svc-sur-mesure.webp" alt="" loading="lazy" width="720" height="900">
+          <span class="num">05</span>
+          <div class="face">
+            <h3 id="sv4-t" data-i18n="sv4.t">Séjours sur mesure</h3>
+            <span class="indice" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span>
+          </div>
+          <div class="volet">
+            <h3 data-i18n="sv4.t">Séjours sur mesure</h3>
+            <p data-i18n="sv4.d">Plusieurs villes en un seul voyage : nous construisons l'itinéraire, les étapes et les activités selon vos envies.</p>
+            <a class="lien-or" href="contact.html#devis" data-i18n="svc.cta">Demander un devis →</a>
+          </div>
+        </article>
+        <article class="carte-svc" tabindex="0" aria-labelledby="sv5-t">
+          <img src="img/svc-groupes.webp" alt="" loading="lazy" width="720" height="900">
+          <span class="num">06</span>
+          <div class="face">
+            <h3 id="sv5-t" data-i18n="sv5.t">Groupes et événements</h3>
+            <span class="indice" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span>
+          </div>
+          <div class="volet">
+            <h3 data-i18n="sv5.t">Groupes et événements</h3>
+            <p data-i18n="sv5.d">Vacances entre amis, en famille ou en groupe, et formules spéciales pour les grands événements, comme la CAN.</p>
+            <a class="lien-or" href="contact.html#devis" data-i18n="svc.cta">Demander un devis →</a>
+          </div>
+        </article>
+        <article class="carte-svc" tabindex="0" aria-labelledby="sv6-t">
+          <img src="img/svc-affaires.webp" alt="" loading="lazy" width="720" height="900">
+          <span class="num">07</span>
+          <div class="face">
+            <h3 id="sv6-t" data-i18n="sv6.t">Affaires, études, religieux</h3>
+            <span class="indice" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span>
+          </div>
+          <div class="volet">
+            <h3 data-i18n="sv6.t">Affaires, études, religieux</h3>
+            <p data-i18n="sv6.d">Billets, hôtel, transferts et accompagnement sur place pour vos déplacements professionnels, d'études ou religieux.</p>
+            <a class="lien-or" href="contact.html#devis" data-i18n="svc.cta">Demander un devis →</a>
+          </div>
+        </article>
+        <article class="carte-svc" tabindex="0" aria-labelledby="sv7-t">
+          <img src="img/svc-achats.webp" alt="" loading="lazy" width="720" height="900">
+          <span class="num">08</span>
+          <div class="face">
+            <h3 id="sv7-t" data-i18n="sv7.t">Achats à distance au Maroc</h3>
+            <span class="indice" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span>
+          </div>
+          <div class="volet">
+            <h3 data-i18n="sv7.t">Achats à distance au Maroc</h3>
+            <p data-i18n="sv7.d">Contact des vendeurs, contrôle de la qualité, conseils de change, négociation du transport et suivi de la livraison.</p>
+            <a class="lien-or" href="contact.html#devis" data-i18n="svc.cta">Demander un devis →</a>
+          </div>
+        </article>
+        <article class="carte-svc" tabindex="0" aria-labelledby="sv8-t">
+          <img src="img/svc-celebrer.webp" alt="" loading="lazy" width="720" height="900">
+          <span class="num">09</span>
+          <div class="face">
+            <h3 id="sv8-t" data-i18n="sv8.t">Moments à célébrer</h3>
+            <span class="indice" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg></span>
+          </div>
+          <div class="volet">
+            <h3 data-i18n="sv8.t">Moments à célébrer</h3>
+            <p data-i18n="sv8.d">Anniversaire, lune de miel, demande en mariage : dîner dans le désert, décoration, surprise organisée dans les moindres détails.</p>
+            <a class="lien-or" href="contact.html#devis" data-i18n="svc.cta">Demander un devis →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="carnet">
+    <div class="wrap">
+      <div class="carnet-head" style="margin-bottom:0">
+        <p class="eyebrow" data-i18n="ps.act.eyebrow">Activités par ville</p>
+        <h2 data-i18n="ps.act.title">Des idées pour vos journées au Maroc</h2>
+        <p class="lead" data-i18n="ps.act.lead">Une sélection de ce que nos voyageurs préfèrent. Tout s'adapte à votre rythme, à votre groupe et à votre budget.</p>
+      </div>
+      <div class="villes">
+        <article class="ville-carte">
+          <div class="photo"><img src="img/ville-casablanca.webp" alt="" loading="lazy"></div>
+          <div class="corps"><h3>Casablanca</h3><ul>
+            <li data-i18n="ps.casa.1">Mosquée Hassan II</li>
+            <li data-i18n="ps.casa.2">Ancienne médina et quartier des Habous</li>
+            <li data-i18n="ps.casa.3">Corniche et plages</li>
+            <li data-i18n="ps.casa.4">Morocco Mall, Anfa Place, Marina</li>
+          </ul></div>
+        </article>
+        <article class="ville-carte">
+          <div class="photo"><img src="img/chameaux-agafay.webp" alt="" loading="lazy"></div>
+          <div class="corps"><h3>Marrakech</h3><ul>
+            <li data-i18n="ps.mar.1">Jemaa el-Fna, Koutoubia, jardin Majorelle</li>
+            <li data-i18n="ps.mar.2">Tour en calèche</li>
+            <li data-i18n="ps.mar.3">Demi-journée dans la vallée de l'Ourika</li>
+            <li data-i18n="ps.mar.4">Quad ou buggy à Agafay</li>
+            <li data-i18n="ps.mar.5">Balade à dos de chameau et dîner dans le désert</li>
+            <li data-i18n="ps.mar.6">Montgolfière, hammam et spa</li>
+          </ul></div>
+        </article>
+        <article class="ville-carte">
+          <div class="photo"><img src="img/ville-fes.webp" alt="" loading="lazy"></div>
+          <div class="corps"><h3>Fès</h3><ul>
+            <li data-i18n="ps.fes.1">Médina de Fès el-Bali</li>
+            <li data-i18n="ps.fes.2">Tanneries Chouara</li>
+            <li data-i18n="ps.fes.3">Médersa Bou Inania</li>
+            <li data-i18n="ps.fes.4">Vue sur la ville depuis les tombeaux mérinides</li>
+          </ul></div>
+        </article>
+        <article class="ville-carte">
+          <div class="photo"><img src="img/ville-rabat.webp" alt="" loading="lazy"></div>
+          <div class="corps"><h3>Rabat</h3><ul>
+            <li data-i18n="ps.rab.1">Tour Hassan et mausolée Mohammed V</li>
+            <li data-i18n="ps.rab.2">Kasbah des Oudayas</li>
+            <li data-i18n="ps.rab.3">Médina et Corniche</li>
+          </ul></div>
+        </article>
+        <article class="ville-carte">
+          <div class="photo"><img src="img/galerie/marina-agadir-m.webp" alt="" loading="lazy"></div>
+          <div class="corps"><h3>Agadir</h3><ul>
+            <li data-i18n="ps.aga.1">Vallée du Paradis avec déjeuner</li>
+            <li data-i18n="ps.aga.2">Sortie en bateau et déjeuner de poisson frais</li>
+            <li data-i18n="ps.aga.3">Crocoparc</li>
+            <li data-i18n="ps.aga.4">Excursion dans le désert avec déjeuner et thé</li>
+          </ul></div>
+        </article>
+        <article class="ville-carte">
+          <div class="photo"><img src="img/ville-tanger.webp" alt="" loading="lazy"></div>
+          <div class="corps"><h3>Tanger</h3><ul>
+            <li data-i18n="ps.tan.1">Kasbah, médina et Petit Socco</li>
+            <li data-i18n="ps.tan.2">Thé au Café Hafa face au détroit</li>
+            <li data-i18n="ps.tan.3">Cap Spartel et grottes d'Hercule</li>
+            <li data-i18n="ps.tan.4">Excursion à Asilah, Tétouan ou Chefchaouen</li>
+            <li data-i18n="ps.tan.5">Accès en TGV depuis Casablanca et Rabat</li>
+          </ul></div>
+        </article>
+        <article class="ville-carte">
+          <div class="photo"><img src="img/ville-desert.webp" alt="" loading="lazy"></div>
+          <div class="corps"><h3>Merzouga</h3><ul>
+            <li data-i18n="ps.mer.1">Dunes de l'Erg Chebbi</li>
+            <li data-i18n="ps.mer.2">Balade à dos de dromadaire au coucher du soleil</li>
+            <li data-i18n="ps.mer.3">Nuit en bivouac sous les étoiles</li>
+          </ul></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="ps.how.eyebrow">Comment ça marche</p>
+      <h2 style="margin-top:16px" data-i18n="ps.how.title">Trois étapes jusqu'à votre voyage</h2>
+      <div class="etapes-simples">
+        <div class="etape-s"><span class="n">1</span><h3 data-i18n="ps.how.1t">Vous nous décrivez votre projet</h3><p data-i18n="ps.how.1d">Dates, nombre de personnes, budget, envies : quelques lignes suffisent, par le formulaire ou sur WhatsApp.</p></div>
+        <div class="etape-s"><span class="n">2</span><h3 data-i18n="ps.how.2t">Vous recevez une proposition détaillée</h3><p data-i18n="ps.how.2d">Hébergement, transferts, activités et un devis clair, ajusté jusqu'à ce qu'il vous convienne.</p></div>
+        <div class="etape-s"><span class="n">3</span><h3 data-i18n="ps.how.3t">Vous validez, nous coordonnons tout</h3><p data-i18n="ps.how.3d">Nous réservons avec nos partenaires sur place et restons joignables pendant tout votre séjour.</p></div>
+      </div>
+      <p style="margin-top:40px"><a class="btn btn-noir" href="contact.html#devis" data-i18n="ps.cta">Demander un devis</a></p>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <div class="cta-video">
+        <video id="cta-video" muted loop playsinline preload="none" poster="img/poster-logo.webp" aria-hidden="true">
+          <source src="video/logo-anim.mp4" type="video/mp4">
+        </video>
+      </div>
+      <h2 data-i18n-html="cta.title">DI'ALLO Conciergerie, <em>et vos voyages deviennent plus sereins.</em></h2>
+      <a class="btn btn-or" href="contact.html#devis" data-i18n="cta.btn">Parlons de votre séjour</a>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="wrap">
+    <div class="grille">
+      <div>
+        <a class="logo" href="index.html"><img src="img/logo-clair.png" alt="DI'ALLO Conciergerie" loading="lazy"></a>
+        <p data-i18n="pied.desc">Conciergerie de voyage indépendante, spécialisée dans les séjours au Maroc.</p>
+        <div class="reseaux">
+          <a href="https://www.instagram.com/di.alloconciergerie/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/profile.php?id=100081681618991" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg></a>
+          <a href="https://www.linkedin.com/company/di-alloconciergerie/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9h4v12H4zM6 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm4 6h4v1.7c.6-1 1.9-2 3.9-2C21 8.7 22 10.6 22 14v7h-4v-6.2c0-1.5 0-3.3-2-3.3s-2.3 1.6-2.3 3.2V21h-4z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3 data-i18n="pied.contact">Contact</h3>
+        <ul>
+          <li><a href="https://wa.me/212640872736" target="_blank" rel="noopener">+212 640 872 736</a></li>
+          <li><a href="https://wa.me/212630324799" target="_blank" rel="noopener">+212 630 324 799</a></li>
+          <li><a href="mailto:di.alloconciergerie@gmail.com">di.alloconciergerie@gmail.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="pied.liens">Plan du site</h3>
+        <ul>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="galerie.html" data-i18n="nav.galerie">Galerie</a></li>
+          <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="apropos.html" data-i18n="nav.apropos">À propos</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="pied.adresse">Adresse</h3>
+        <p>Résidence Khalil, Imm. 11, N°02 RDC<br>Sidi Moumen, 20402 Casablanca<br>Maroc</p>
+      </div>
+      <div>
+        <h3 data-i18n="pied.horaires">Horaires</h3>
+        <p data-i18n-html="pied.h">Lundi – samedi : 8 h – 21 h<br>Dimanche : sur WhatsApp</p>
+      </div>
+    </div>
+    <div class="bas">
+      <span>© <span id="annee">2026</span> DI'ALLO Conciergerie</span>
+      <span data-i18n="hero.slogan">Et vos voyages deviennent plus sereins</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-flottant wa-lien" href="https://wa.me/212640872736" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>
+</a>
+<script src="js/site.js"></script>
+
+<script type="module" src="js/devis.js"></script>
+</body>
+</html>

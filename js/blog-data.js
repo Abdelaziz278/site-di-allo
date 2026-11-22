@@ -1,0 +1,477 @@
+/* Articles du blog DI'ALLO Conciergerie.
+   Ces articles servent de base. Quand le CRM publiera des articles dans Firebase
+   (document public_site/blog), le site les affichera à la place de cette liste. */
+window.BLOG_CATEGORIES = [
+  { id: 'villes', fr: 'Villes et spécialités', en: 'Cities and specialities' },
+  { id: 'decouvrir', fr: 'À découvrir', en: 'Places to discover' },
+  { id: 'actualites', fr: 'Actualités du Maroc', en: 'Morocco news' },
+  { id: 'evenements', fr: 'Événements touristiques', en: 'Tourist events' },
+  { id: 'corporate', fr: 'Événements corporate', en: 'Corporate events' }
+];
+
+window.BLOG_ARTICLES = [
+  {
+    slug: 'tanger-ville-du-detroit',
+    cat: 'villes',
+    date: '2026-11-22',
+    img: 'img/blog/tanger-medina.webp',
+    cover: { lieu: 'Tanger', region: { fr: 'Nord · Détroit de Gibraltar', en: 'North · Strait of Gibraltar' } },
+    title: { fr: 'Tanger, la ville du détroit entre deux mers', en: 'Tangier, the city of the strait between two seas' },
+    excerpt: {
+      fr: 'Kasbah, Café Hafa, cap Spartel et grottes d’Hercule : Tanger se rejoint en un peu plus de 2 heures de TGV depuis Casablanca.',
+      en: 'Kasbah, Café Hafa, Cape Spartel and the Caves of Hercules: Tangier is just over 2 hours from Casablanca by high-speed train.'
+    },
+    body: {
+      fr: `<p>Face à l'Espagne, Tanger regarde à la fois la Méditerranée et l'Atlantique. Ville d'écrivains et d'artistes, elle mélange influences marocaines, andalouses et européennes, et reste la porte d'entrée idéale pour découvrir le nord du Maroc.</p>
+<h3>La kasbah et la médina</h3>
+<p>Le cœur historique se découvre à pied : les ruelles blanches de la kasbah, son musée installé dans l'ancien palais, la médina, le Petit Socco et la Grande Mosquée. Séjourner dans la kasbah permet de tout faire à pied.</p>
+<h3>Un thé au Café Hafa</h3>
+<p>Ouvert en 1921 dans le quartier du Marshan, le Café Hafa est une institution. Ses terrasses en gradins dominent le détroit de Gibraltar : on y boit le thé à la menthe en regardant le coucher du soleil, comme les nombreux artistes qui y sont passés.</p>
+<h3>Cap Spartel et grottes d'Hercule</h3>
+<p>À environ 14 km de la ville, le cap Spartel et son phare marquent la rencontre entre l'Atlantique et la Méditerranée. Quelques kilomètres plus au sud, les grottes d'Hercule, creusées par la mer, sont l'une des visites les plus populaires de la région. Les plages d'Achakar complètent bien la demi-journée.</p>
+<h3>Venir à Tanger</h3>
+<p>Le TGV Al Boraq relie Casablanca à Tanger en un peu plus de 2 heures, avec un arrêt à Rabat et Kénitra. Tanger se combine facilement avec Asilah, Tétouan, Chefchaouen ou le village de Belyounech. Nous organisons vos billets, vos transferts, l'hébergement et les visites guidées.</p>`,
+      en: `<p>Facing Spain, Tangier looks out over both the Mediterranean and the Atlantic. A city of writers and artists, it blends Moroccan, Andalusian and European influences and is the ideal gateway to northern Morocco.</p>
+<h3>The kasbah and the medina</h3>
+<p>The historic heart is best explored on foot: the white alleys of the kasbah, its museum in the former palace, the medina, the Petit Socco and the Great Mosque. Staying in the kasbah lets you walk everywhere.</p>
+<h3>Tea at Café Hafa</h3>
+<p>Opened in 1921 in the Marshan district, Café Hafa is an institution. Its tiered terraces overlook the Strait of Gibraltar: you sip mint tea while watching the sunset, like the many artists who came before you.</p>
+<h3>Cape Spartel and the Caves of Hercules</h3>
+<p>About 14 km from the city, Cape Spartel and its lighthouse mark the meeting point of the Atlantic and the Mediterranean. A few kilometres south, the Caves of Hercules, carved by the sea, are one of the most popular sights in the region. The Achakar beaches round off the half-day nicely.</p>
+<h3>Getting to Tangier</h3>
+<p>The Al Boraq high-speed train links Casablanca to Tangier in just over 2 hours, stopping at Rabat and Kenitra. Tangier combines easily with Asilah, Tetouan, Chefchaouen or the village of Belyounech. We arrange your tickets, transfers, accommodation and guided visits.</p>`
+    },
+    sources: [
+      { label: 'Lonely Planet, visiter Tanger', url: 'https://www.lonelyplanet.fr/article/visiter-tanger-au-maroc-le-guide-complet' },
+      { label: 'Barceló, le cap Spartel', url: 'https://www.barcelo.com/guia-turismo/fr/?p=650830' },
+      { label: 'Hespress, Al Boraq Casablanca-Tanger', url: 'https://fr.hespress.com/483501-le-san-francisco-chronicle-salue-al-boraq-premier-et-unique-tgv-dafrique.html' }
+    ]
+  },
+  {
+    slug: 'belyounech-village-cache',
+    cat: 'decouvrir',
+    date: '2026-11-22',
+    img: 'img/blog/belyounech.webp',
+    cover: { lieu: 'Belyounech', region: { fr: 'Nord · Détroit de Gibraltar', en: 'North · Strait of Gibraltar' } },
+    title: { fr: 'Belyounech, le village caché face à Gibraltar', en: 'Belyounech, the hidden village facing Gibraltar' },
+    excerpt: {
+      fr: 'Un village de pêcheurs entre montagne et Méditerranée, au pied du Jbel Moussa, à quelques kilomètres de Ceuta.',
+      en: 'A fishing village between mountain and Mediterranean, at the foot of Jbel Moussa, a few kilometres from Ceuta.'
+    },
+    body: {
+      fr: `<p>Tout au nord du Maroc, à environ 7 km à l'ouest de Ceuta, Belyounech est un petit village de pêcheurs serré entre la montagne et la mer. Beaucoup de voyageurs passent sur la route sans s'y arrêter : c'est justement ce qui fait son charme.</p>
+<h3>Le Jbel Moussa et les colonnes d'Hercule</h3>
+<p>Le village est dominé par le Jbel Moussa (851 m), que l'on surnomme « la femme endormie » à cause de sa silhouette. Avec le rocher de Gibraltar, de l'autre côté du détroit, il formait dans l'Antiquité les fameuses colonnes d'Hercule. Les randonneurs peuvent monter au sommet : comptez environ cinq heures à rythme modéré, avec une vue sur l'Europe toute proche.</p>
+<h3>Une nature protégée</h3>
+<p>Le secteur fait partie d'une aire protégée d'environ 50 km², reconnue pour sa grande richesse naturelle sur la côte méditerranéenne. En bas, une petite plage de galets, une eau claire appréciée des amateurs de plongée et quelques cafés où l'on mange du poisson frais avec un thé à la menthe.</p>
+<h3>Comment en profiter</h3>
+<p>Belyounech se visite facilement en excursion depuis Tanger ou Tétouan, ou en étape d'un circuit dans le nord avec Chefchaouen. Nous organisons le transport, un guide pour la randonnée du Jbel Moussa et un déjeuner face au détroit.</p>`,
+      en: `<p>At the very north of Morocco, about 7 km west of Ceuta, Belyounech is a small fishing village squeezed between mountain and sea. Many travellers drive past without stopping, which is exactly what makes it charming.</p>
+<h3>Jbel Moussa and the Pillars of Hercules</h3>
+<p>The village is overlooked by Jbel Moussa (851 m), nicknamed "the sleeping woman" because of its silhouette. Together with the Rock of Gibraltar across the strait, it formed the famous Pillars of Hercules in ancient times. Hikers can climb to the summit: allow about five hours at a moderate pace, with views of nearby Europe.</p>
+<h3>Protected nature</h3>
+<p>The area is part of a protected zone of about 50 km², known for its rich wildlife on the Mediterranean coast. Below, there is a small pebble beach, clear water popular with divers, and a few cafés serving fresh fish and mint tea.</p>
+<h3>How to enjoy it</h3>
+<p>Belyounech is an easy day trip from Tangier or Tetouan, or a stop on a northern tour with Chefchaouen. We arrange transport, a guide for the Jbel Moussa hike and lunch facing the strait.</p>`
+    },
+    sources: [
+      { label: 'Bewildered in Morocco, Belyounech et le Jbel Moussa', url: 'https://bewilderedinmorocco.com/?p=9454' },
+      { label: 'Carte de l’aire protégée du Jbel Moussa (RAC/SPA)', url: 'https://rac-spa.org/sites/default/files/doc_medmpa_network/morocco/carte_sur_jbel_moussa.pdf' }
+    ]
+  },
+  {
+    slug: 'aglou-plage-grottes-pecheurs',
+    cat: 'decouvrir',
+    date: '2026-11-21',
+    cover: { lieu: 'Aglou', region: { fr: 'Sud · Près de Tiznit', en: 'South · Near Tiznit' } },
+    title: { fr: 'Aglou, la plage tranquille et ses grottes de pêcheurs', en: 'Aglou, the quiet beach and its fishermen’s caves' },
+    excerpt: {
+      fr: 'À 15 km de Tiznit : une grande plage labellisée Pavillon Bleu, du surf pour débutants et des grottes creusées dans la falaise.',
+      en: '15 km from Tiznit: a long Blue Flag beach, beginner-friendly surf and caves carved into the cliffs.'
+    },
+    body: {
+      fr: `<p>À une quinzaine de kilomètres de Tiznit et une centaine au sud d'Agadir, Aglou est l'escapade préférée des habitants de la région pour fuir la chaleur. Pour les voyageurs, c'est encore un secret bien gardé.</p>
+<h3>Une plage préservée</h3>
+<p>La grande plage de sable fin a obtenu le label Pavillon Bleu pour la quinzième année consécutive. On y vient pour la baignade, la promenade au coucher du soleil, les balades à dos de chameau ou en quad, et le surf : les vagues régulières conviennent bien aux débutants.</p>
+<h3>Les grottes de pêcheurs</h3>
+<p>La curiosité d'Aglou, ce sont ses grottes creusées à même la falaise par les pêcheurs. Certaines ont été aménagées pour y dormir : une nuit au son des vagues, avec un tajine de poulpe ou des sardines grillées, c'est une expérience qu'on n'oublie pas.</p>
+<h3>À combiner avec Tiznit</h3>
+<p>Ne manquez pas la médina de Tiznit, réputée pour ses bijoux en argent. Depuis l'aéroport d'Agadir, comptez environ 1 h 30 de route : nous nous occupons du transfert, de l'hébergement et des activités.</p>`,
+      en: `<p>About fifteen kilometres from Tiznit and a hundred south of Agadir, Aglou is where locals go to escape the heat. For travellers, it is still a well-kept secret.</p>
+<h3>An unspoilt beach</h3>
+<p>The long sandy beach has held the Blue Flag label for fifteen years in a row. People come for swimming, sunset walks, camel or quad rides, and surfing: the regular waves suit beginners well.</p>
+<h3>The fishermen's caves</h3>
+<p>Aglou's highlight is its caves, dug into the cliffs by fishermen. Some have been converted for overnight stays: a night to the sound of the waves, with an octopus tagine or grilled sardines, is an experience you won't forget.</p>
+<h3>Combine it with Tiznit</h3>
+<p>Don't miss the Tiznit medina, famous for its silver jewellery. From Agadir airport, allow about 1.5 hours by road: we take care of the transfer, accommodation and activities.</p>`
+    },
+    sources: [
+      { label: 'Maroc.ma, la plage Sidi Moussa Aglou', url: 'https://maroc.ma/fr/actualites/la-plage-sidi-moussa-aglou-une-destination-prisee-pour-sa-beaute-naturelle-et-sa-tranquillite' },
+      { label: 'Routard, Aglou', url: 'https://www.routard.com/fr/guide/afrique/maroc/cote-atlantique/aglou' },
+      { label: 'Aujourd’hui le Maroc, les grottes d’Aglou', url: 'https://aujourdhui.ma/?p=123750' }
+    ]
+  },
+  {
+    slug: 'tamaris-dar-bouazza-plages',
+    cat: 'decouvrir',
+    date: '2026-11-20',
+    cover: { lieu: 'Tamaris', region: { fr: 'Dar Bouazza · Casablanca', en: 'Dar Bouazza · Casablanca' } },
+    title: { fr: 'Tamaris, la plage des Casablancais à 20 minutes de la ville', en: 'Tamaris, Casablanca’s beach 20 minutes from the city' },
+    excerpt: {
+      fr: 'À Dar Bouazza, les plages de Tamaris ont fait peau neuve. Idéal pour une pause océan avant ou après un séjour à Casablanca.',
+      en: 'In Dar Bouazza, the Tamaris beaches have been renovated. Ideal for an ocean break before or after a stay in Casablanca.'
+    },
+    body: {
+      fr: `<p>À une vingtaine de kilomètres à l'ouest de Casablanca, Dar Bouazza est devenue l'escapade balnéaire des Casablancais. Son quartier le plus connu, Tamaris, aligne plusieurs plages le long de l'Atlantique.</p>
+<h3>Des plages rénovées</h3>
+<p>Les plages Tamaris 1, 2 et 3 ont été réaménagées pour l'été 2026, avec de nouveaux équipements gratuits pour les visiteurs. Au sud de la pointe de Tamaris, une longue plage permet de marcher plusieurs kilomètres face à l'océan.</p>
+<h3>Une nature inattendue</h3>
+<p>Près de la côte se trouvent les dayas, des zones humides devenues rares dans la région de Casablanca. Les ornithologues y ont recensé 177 espèces d'oiseaux depuis 2011.</p>
+<h3>Pourquoi y séjourner</h3>
+<p>Tamaris compte de nombreuses résidences avec piscine, à moins d'une heure de l'aéroport Mohammed V. C'est une bonne option pour une famille ou un groupe qui veut le calme de la mer tout en restant proche de Casablanca. Selon les disponibilités de nos partenaires, nous trouvons le logement adapté et organisons vos trajets.</p>`,
+      en: `<p>About twenty kilometres west of Casablanca, Dar Bouazza has become the city's seaside getaway. Its best-known area, Tamaris, has several beaches along the Atlantic.</p>
+<h3>Renovated beaches</h3>
+<p>The Tamaris 1, 2 and 3 beaches were refurbished for summer 2026, with new free facilities for visitors. South of Tamaris point, a long beach lets you walk for several kilometres along the ocean.</p>
+<h3>Unexpected nature</h3>
+<p>Near the coast lie the dayas, wetlands that have become rare in the Casablanca area. Birdwatchers have recorded 177 bird species there since 2011.</p>
+<h3>Why stay there</h3>
+<p>Tamaris has many residences with pools, less than an hour from Mohammed V airport. It is a good option for families or groups who want a quiet seaside stay close to Casablanca. Depending on our partners' availability, we find the right accommodation and arrange your transport.</p>`
+    },
+    sources: [
+      { label: 'Le360, les plages de Tamaris en 2026', url: 'https://fr.le360.ma/societe/a-tamaris-les-plages-se-reinventent-avec-wi-fi-gratuit-piscine-et-nouveaux-services_NOWOR7XNP5CTVE3M2MALV7Q3BE/' },
+      { label: 'Le Matin, Dar Bouazza', url: 'https://lematin.ma/journal/2009/Dar-Bouazza_Le-nouvel-eden-des-Casablancais/121320.html' },
+      { label: 'Wikipédia, Dar Bouazza', url: 'https://www.wikipedia.org/wiki/Dar_Bouazza' }
+    ]
+  },
+  {
+    slug: 'pepites-meconnues-cote-marocaine',
+    cat: 'decouvrir',
+    date: '2026-11-19',
+    img: 'img/blog/legzira.webp',
+    cover: { lieu: 'Pépites méconnues', region: { fr: 'Côte atlantique', en: 'Atlantic coast' } },
+    title: { fr: '4 pépites méconnues de la côte marocaine', en: '4 hidden gems on the Moroccan coast' },
+    excerpt: {
+      fr: 'Oualidia, Mirleft, Legzira, Imsouane : loin des foules, quatre lieux à glisser dans votre prochain voyage.',
+      en: 'Oualidia, Mirleft, Legzira, Imsouane: away from the crowds, four places for your next trip.'
+    },
+    body: {
+      fr: `<h3>Oualidia, la lagune aux huîtres</h3>
+<p>Entre El Jadida et Safi, à environ 160 km de Casablanca, Oualidia s'organise autour d'une lagune protégée par un cordon de dunes. Eaux calmes, oiseaux migrateurs et parcs à huîtres : parfait pour une escapade gourmande et reposante.</p>
+<h3>Mirleft, le secret du Sud</h3>
+<p>À environ 2 h 30 de route au sud d'Agadir, Mirleft offre une côte sauvage, des falaises et des plages presque désertes. Le village est une bonne base pour découvrir Sidi Ifni et Tafraout.</p>
+<h3>Legzira, les arches rouges</h3>
+<p>Entre Mirleft et Sidi Ifni, la plage de Legzira est célèbre pour ses arches de roche rouge qui tranchent avec le sable. Un paradis pour les photographes. Attention : la baignade y est déconseillée à cause des vents et des courants forts.</p>
+<h3>Imsouane, le village des surfeurs</h3>
+<p>Entre Agadir et Essaouira, Imsouane est un petit village de pêcheurs connu des surfeurs pour ses longues vagues. On y vient pour l'ambiance simple, le poisson du port et les couchers de soleil.</p>
+<p>Ces lieux sont parfois loin des grandes villes : nous construisons l'itinéraire, réservons les étapes et organisons les transferts pour que vous n'ayez qu'à profiter.</p>`,
+      en: `<h3>Oualidia, the oyster lagoon</h3>
+<p>Between El Jadida and Safi, about 160 km from Casablanca, Oualidia sits around a lagoon sheltered by a line of dunes. Calm waters, migratory birds and oyster farms: perfect for a relaxing foodie getaway.</p>
+<h3>Mirleft, the secret of the South</h3>
+<p>About 2.5 hours' drive south of Agadir, Mirleft offers a wild coastline, cliffs and almost deserted beaches. The village is a good base for exploring Sidi Ifni and Tafraout.</p>
+<h3>Legzira, the red arches</h3>
+<p>Between Mirleft and Sidi Ifni, Legzira beach is famous for its red rock arches standing out against the sand. A paradise for photographers. Note: swimming is not recommended because of strong winds and currents.</p>
+<h3>Imsouane, the surfers' village</h3>
+<p>Between Agadir and Essaouira, Imsouane is a small fishing village known to surfers for its long waves. People come for the laid-back atmosphere, fish from the harbour and the sunsets.</p>
+<p>These places can be far from the big cities: we build the itinerary, book each stop and arrange transfers so you only have to enjoy.</p>`
+    },
+    sources: [
+      { label: 'Le360, Oualidia selon Le Figaro', url: 'https://fr.le360.ma/medias/les-4-echappees-secretes-a-moins-de-deux-heures-de-casablanca-a-visiter-selon-le-figaro_JRM5R7VDZBA3FFBALBIJNY7YUI/' },
+      { label: 'Journey Beyond Travel, villes côtières', url: 'https://www.journeybeyondtravel.com/blog/6-moroccan-coastal-towns.html' },
+      { label: 'Lonely Planet, les plus belles plages du Maroc', url: 'https://www.lonelyplanet.fr/article/les-8-plus-belles-plages-du-maroc' }
+    ]
+  },
+  {
+    slug: 'can-maroc-vlog-supporters-senegalais',
+    cat: 'evenements',
+    date: '2026-11-22',
+    img: 'img/video-can.webp',
+    video: { id: 'hJXlPzY1_Cc', start: 330 },
+    title: {
+      fr: 'La CAN 2025 au Maroc en vidéo, avec Ibra « L’agent FIFA »',
+      en: 'AFCON 2025 in Morocco on video, with Ibra "L’agent FIFA"'
+    },
+    excerpt: {
+      fr: 'TGV, bus, stades neufs : le vlogueur sénégalais part à Tanger pour le match Sénégal-Botswana.',
+      en: 'High-speed train, buses, new stadiums: the Senegalese vlogger heads to Tangier for the Senegal–Botswana match.'
+    },
+    body: {
+      fr: `<p>Fin décembre 2025, le vlogueur Ibra, de la chaîne YouTube « L'agent FIFA », a partagé son voyage à la Coupe d'Afrique des nations au Maroc. Il y montre les infrastructures mises en place pour la compétition : le TGV entre les grandes villes, les bus modernes et les nouveaux stades, jusqu'à son arrivée à Tanger pour le match Sénégal-Botswana.</p>
+{{VIDEO}}
+<p>La vidéo démarre à 5 min 30. Vous pouvez aussi la regarder directement sur YouTube.</p>
+<h3>Venir au Maroc pour un grand événement sportif</h3>
+<p>Le Maroc accueille de plus en plus de compétitions internationales, et coorganisera la Coupe du monde 2030. Pour un groupe de supporters, une famille ou une entreprise, nous organisons l'hébergement près des stades, les transferts, les billets de train et les sorties entre deux matchs.</p>`,
+      en: `<p>In late December 2025, vlogger Ibra, from the YouTube channel "L'agent FIFA", shared his trip to the Africa Cup of Nations in Morocco. He shows the infrastructure built for the tournament: the high-speed train between major cities, modern buses and new stadiums, all the way to his arrival in Tangier for the Senegal–Botswana match.</p>
+{{VIDEO}}
+<p>The video starts at 5:30. You can also watch it directly on YouTube.</p>
+<h3>Coming to Morocco for a major sporting event</h3>
+<p>Morocco hosts more and more international competitions and will co-host the 2030 World Cup. For a group of supporters, a family or a company, we arrange accommodation near the stadiums, transfers, train tickets and outings between matches.</p>`
+    },
+    sources: [
+      { label: 'Ibra I L’agent FIFA, la vidéo sur YouTube', url: 'https://www.youtube.com/watch?v=hJXlPzY1_Cc&t=330s' }
+    ]
+  },
+  {
+    slug: 'festival-film-marrakech-2026',
+    cat: 'evenements',
+    date: '2026-11-22',
+    img: 'img/lanternes-jemaa-el-fna.webp',
+    title: {
+      fr: "Festival du film de Marrakech : la 23e édition jusqu'au 28 novembre",
+      en: 'Marrakech Film Festival: the 23rd edition runs until 28 November'
+    },
+    excerpt: {
+      fr: "76 films venus de 39 pays : la ville ocre vit au rythme du cinéma jusqu'au 28 novembre 2026.",
+      en: 'Seventy-six films from 39 countries: the Red City lives to the rhythm of cinema until 28 November 2026.'
+    },
+    body: {
+      fr: `<p>Le Festival international du film de Marrakech (FIFM) tient sa 23e édition du 20 au 28 novembre 2026. Au programme : 76 films issus de 39 pays, dont une compétition officielle de premiers et deuxièmes longs métrages, des hommages et des rencontres avec des cinéastes.</p>
+<p>Pour le public, l'accès se fait avec un e-pass gratuit, réservé aux plus de 18 ans. C'est l'occasion de profiter de la douceur de Marrakech en novembre, avec des journées autour de 20 °C, entre deux séances.</p>
+<h3>Notre conseil</h3>
+<p>Pendant le festival, les hôtels du quartier de l'Hivernage sont très demandés. Si vous voulez combiner cinéma, médina et une soirée dans le désert d'Agafay, prévenez-nous tôt : nous trouvons un logement bien placé et organisons vos trajets entre les lieux de projection.</p>`,
+      en: `<p>The Marrakech International Film Festival (FIFM) holds its 23rd edition from 20 to 28 November 2026. The programme features 76 films from 39 countries, including an official competition for first and second features, tributes and meetings with filmmakers.</p>
+<p>The public gets in with a free e-pass, open to anyone over 18. It is a great chance to enjoy Marrakech's mild November weather, with days around 20 °C, between screenings.</p>
+<h3>Our tip</h3>
+<p>During the festival, hotels in the Hivernage district are in high demand. If you want to combine cinema, the medina and an evening in the Agafay desert, let us know early: we will find well-located accommodation and arrange your transfers between venues.</p>`
+    },
+    sources: [
+      { label: 'Le360, programme de la 23e édition', url: 'https://fr.le360.ma/culture/fifm-2026-76-films-trois-hommages-et-dix-rencontres-au-programme-de-la-23eme-edition_YKR2YKZHTND4HKBBIR2VO7ZQQY/' },
+      { label: 'TelQuel, FIFM 2026', url: 'https://telquel.ma/instant-t/2026/11/02/marrakech-2026-le-fifm-devoile-les-films-de-la-competition-officielle-et-le-reste-de-la-programmation_2016142/' }
+    ]
+  },
+  {
+    slug: 'tourisme-maroc-2026',
+    cat: 'actualites',
+    date: '2026-11-21',
+    img: 'img/chameaux-agafay.webp',
+    title: {
+      fr: 'Tourisme : le Maroc enchaîne les records et vise 26 millions de visiteurs en 2030',
+      en: 'Tourism: Morocco keeps breaking records and targets 26 million visitors by 2030'
+    },
+    excerpt: {
+      fr: 'Après 19,8 millions de touristes en 2025, la dynamique se poursuit en 2026 avec 15,7 millions d’arrivées à fin septembre.',
+      en: 'After 19.8 million tourists in 2025, momentum continues in 2026 with 15.7 million arrivals by the end of September.'
+    },
+    body: {
+      fr: `<p>Le Maroc a accueilli 19,8 millions de touristes en 2025, une hausse de 14 % par rapport à 2024. Le mouvement continue en 2026 : à fin septembre, le pays comptait déjà 15,7 millions d'arrivées, soit 5 % de plus qu'un an plus tôt.</p>
+<p>L'objectif affiché par le ministère du Tourisme est d'atteindre 26 millions de visiteurs par an d'ici 2030, l'année où le Maroc coorganisera la Coupe du monde de football.</p>
+<h3>Ce que cela change pour votre voyage</h3>
+<p>Plus de visiteurs, c'est plus de vols directs, mais aussi des hôtels et des activités qui se remplissent plus vite, surtout pendant les vacances scolaires et les grands événements. Réserver tôt et passer par quelqu'un sur place permet d'obtenir les bons logements, au bon prix, sans mauvaise surprise.</p>`,
+      en: `<p>Morocco welcomed 19.8 million tourists in 2025, up 14% on 2024. The trend continues in 2026: by the end of September, the country had already recorded 15.7 million arrivals, 5% more than a year earlier.</p>
+<p>The Ministry of Tourism's stated goal is to reach 26 million visitors a year by 2030, the year Morocco co-hosts the FIFA World Cup.</p>
+<h3>What this means for your trip</h3>
+<p>More visitors means more direct flights, but also hotels and activities that fill up faster, especially during school holidays and major events. Booking early and working with someone on the ground helps you secure the right accommodation at the right price, with no unpleasant surprises.</p>`
+    },
+    sources: [
+      { label: 'Le360, record de 2025', url: 'https://fr.le360.ma/economie/une-annee-record-pour-le-tourisme-marocain-pres-de-20-millions-de-visiteurs-en-2025_I2KJAKHVRJBYPBLNJZYKB6CZ3M/' },
+      { label: 'TelQuel, chiffres à fin septembre 2026', url: 'https://telquel.ma/instant-t/2026/10/08/157-millions-de-touristes-accueillis-au-maroc-a-fin-septembre-2026_2012035/' }
+    ]
+  },
+  {
+    slug: 'gitex-africa-siam-2027',
+    cat: 'corporate',
+    date: '2026-11-20',
+    img: 'img/svc-affaires.webp',
+    title: {
+      fr: 'GITEX Africa, SIAM : les salons professionnels à préparer pour 2027',
+      en: 'GITEX Africa, SIAM: the trade shows to plan for in 2027'
+    },
+    excerpt: {
+      fr: 'Technologie à Marrakech, agriculture à Meknès : deux grands rendez-vous d’affaires en avril 2027.',
+      en: 'Technology in Marrakech, agriculture in Meknes: two major business events in April 2027.'
+    },
+    body: {
+      fr: `<p><strong>GITEX Africa</strong>, le grand salon africain de la technologie et des start-up, est annoncé pour sa 5e édition du 26 au 28 avril 2027 à Marrakech. Les organisateurs attendent plus de 1 600 exposants et environ 60 000 visiteurs, avec l'intelligence artificielle comme thème central.</p>
+<p>Quelques jours plus tôt, le <strong>Salon international de l'agriculture au Maroc (SIAM)</strong> revient à Meknès à partir du 19 avril 2027. L'édition 2026 avait réuni plus d'un million de visiteurs et près de 1 600 exposants venus de 76 pays.</p>
+<h3>Venir en délégation</h3>
+<p>Ces semaines-là, les hôtels de Marrakech et de Meknès se remplissent très vite. Pour une entreprise ou une délégation, nous organisons l'hébergement, les transferts depuis l'aéroport, les navettes vers le salon et, si vous le souhaitez, un dîner ou une excursion pour vos invités.</p>`,
+      en: `<p><strong>GITEX Africa</strong>, Africa's leading technology and startup show, has announced its 5th edition for 26 to 28 April 2027 in Marrakech. Organisers expect more than 1,600 exhibitors and around 60,000 visitors, with artificial intelligence as the central theme.</p>
+<p>A few days earlier, the <strong>International Agriculture Show in Morocco (SIAM)</strong> returns to Meknes from 19 April 2027. The 2026 edition drew more than a million visitors and nearly 1,600 exhibitors from 76 countries.</p>
+<h3>Coming as a delegation</h3>
+<p>During those weeks, hotels in Marrakech and Meknes fill up very quickly. For a company or a delegation, we arrange accommodation, airport transfers, shuttles to the show and, if you wish, a dinner or an excursion for your guests.</p>`
+    },
+    sources: [
+      { label: 'Financial Afrik, GITEX Africa 2027', url: 'https://www.financialafrik.com/agenda/marrakech-5eme-edition-du-gitex-africa/' },
+      { label: 'Team France Export, SIAM 2027', url: 'https://www.teamfrance-export.fr/evenements/siam-2027-pavillon-france-equipements-et-solutions-pour-lagriculture-et-lagroalimentaire-maroc' }
+    ]
+  },
+  {
+    slug: 'agenda-2027-marathon-gnaoua',
+    cat: 'evenements',
+    date: '2026-11-19',
+    img: 'img/svc-groupes.webp',
+    title: {
+      fr: 'Agenda 2027 : marathon de Marrakech, festival Gnaoua et Mawazine',
+      en: '2027 calendar: Marrakech Marathon, Gnaoua Festival and Mawazine'
+    },
+    excerpt: {
+      fr: 'Courir dans la ville ocre en janvier, vibrer à Essaouira et à Rabat en juin : les dates à noter.',
+      en: 'Running through the Red City in January, dancing in Essaouira and Rabat in June: the dates to save.'
+    },
+    body: {
+      fr: `<h3>Marathon international de Marrakech : 31 janvier 2027</h3>
+<p>La 37e édition partira le dimanche 31 janvier 2027 de l'avenue de la Ménara, avec un marathon et un semi-marathon sur un parcours plat qui longe les remparts. Nouveauté : une course de 5 km ouverte à tous la veille, le samedi 30 janvier.</p>
+<h3>Festival Gnaoua d'Essaouira : 24 au 26 juin 2027</h3>
+<p>Le festival Gnaoua et musiques du monde a réuni plus de 300 000 personnes en 2026. Sa 28e édition est annoncée du 24 au 26 juin 2027, avec ses concerts sur les places et les remparts de la médina.</p>
+<h3>Mawazine à Rabat : fin juin</h3>
+<p>Le grand festival de musique de Rabat et Salé se tient habituellement fin juin (du 19 au 27 juin en 2026). Les dates 2027 ne sont pas encore annoncées : nous mettrons cet article à jour.</p>
+<p>Vous voulez courir, danser ou simplement profiter de l'ambiance ? Nous réservons votre hébergement près des lieux et organisons vos déplacements.</p>`,
+      en: `<h3>Marrakech International Marathon: 31 January 2027</h3>
+<p>The 37th edition starts on Sunday 31 January 2027 from Avenue de la Ménara, with a marathon and a half marathon on a flat course along the city walls. New this year: a 5 km race open to everyone the day before, Saturday 30 January.</p>
+<h3>Gnaoua Festival in Essaouira: 24 to 26 June 2027</h3>
+<p>The Gnaoua and World Music Festival drew more than 300,000 people in 2026. Its 28th edition is announced for 24 to 26 June 2027, with concerts on the squares and ramparts of the medina.</p>
+<h3>Mawazine in Rabat: late June</h3>
+<p>Rabat and Salé's big music festival usually takes place in late June (19 to 27 June in 2026). The 2027 dates have not been announced yet: we will update this article.</p>
+<p>Want to run, dance or simply soak up the atmosphere? We book your accommodation close to the venues and arrange your transport.</p>`
+    },
+    sources: [
+      { label: 'Marathon international de Marrakech (site officiel)', url: 'https://marathonmarrakech.ma/?lang=en' },
+      { label: 'Le Desk, clôture du festival Gnaoua 2026', url: 'https://ledesk.ma/culture/le-festival-gnaoua-et-musiques-du-monde-cloture-sa-27e-edition-a-essaouira/' },
+      { label: 'Morocco World News, Mawazine 2026', url: 'https://www.moroccoworldnews.com/2026/04/288645/mawazine-festival-returns-for-21st-edition-from-june-19-27/' }
+    ]
+  },
+  {
+    slug: 'marrakech-specialites',
+    cat: 'villes',
+    date: '2026-11-18',
+    img: 'img/souk-marrakech.webp',
+    title: {
+      fr: 'Marrakech : que goûter et que rapporter de la ville ocre',
+      en: 'Marrakech: what to taste and what to bring home from the Red City'
+    },
+    excerpt: {
+      fr: 'Tanjia, pastilla, thé à la menthe, babouches et lanternes : le meilleur de Marrakech, à table et dans les souks.',
+      en: 'Tanjia, pastilla, mint tea, babouches and lanterns: the best of Marrakech, at the table and in the souks.'
+    },
+    body: {
+      fr: `<h3>À goûter</h3>
+<p>La <strong>tanjia</strong> est le plat emblématique de Marrakech : de la viande de bœuf ou d'agneau, du citron confit, de l'ail et des épices, cuits lentement dans une jarre en terre enfouie dans les cendres du four d'un hammam. On la partage le plus souvent entre amis.</p>
+<p>Autour de la place Jemaa el-Fna, le soir, les stands proposent brochettes, escargots au bouillon épicé et jus d'orange pressé. Pour finir, rien ne vaut un <strong>thé à la menthe</strong> servi bien sucré.</p>
+<h3>À rapporter</h3>
+<p>Dans les souks, on trouve des <strong>babouches</strong> en cuir, des <strong>lanternes</strong> en métal ciselé, des tapis berbères, des épices et de l'huile d'argan. N'hésitez pas à négocier : c'est la tradition, et cela fait partie de l'expérience.</p>
+<p>Vous ne savez pas où acheter en confiance ? Nous vous accompagnons chez des artisans sérieux, et nous pouvons même gérer l'envoi de vos achats.</p>`,
+      en: `<h3>What to taste</h3>
+<p><strong>Tanjia</strong> is Marrakech's signature dish: beef or lamb, preserved lemon, garlic and spices, slow-cooked in a clay jar buried in the embers of a hammam furnace. It is usually shared among friends.</p>
+<p>Around Jemaa el-Fna square in the evening, food stalls serve skewers, snails in a spicy broth and fresh orange juice. To finish, nothing beats a sweet <strong>mint tea</strong>.</p>
+<h3>What to bring home</h3>
+<p>In the souks you will find leather <strong>babouches</strong>, chiselled metal <strong>lanterns</strong>, Berber rugs, spices and argan oil. Feel free to haggle: it is the tradition, and part of the experience.</p>
+<p>Not sure where to shop with confidence? We take you to reliable artisans, and we can even handle shipping your purchases.</p>`
+    },
+    sources: []
+  },
+  {
+    slug: 'fes-capitale-spirituelle',
+    cat: 'villes',
+    date: '2026-11-17',
+    img: 'img/ville-fes.webp',
+    title: {
+      fr: 'Fès, capitale spirituelle et artisanale du Maroc',
+      en: "Fez, Morocco's spiritual and craft capital"
+    },
+    excerpt: {
+      fr: 'La plus grande médina du pays, ses tanneries, son zellige et sa pastilla : Fès se découvre lentement.',
+      en: "The country's largest medina, its tanneries, its zellige tiles and its pastilla: Fez is best discovered slowly."
+    },
+    body: {
+      fr: `<p>Fondée au IXe siècle, Fès possède avec <strong>Fès el-Bali</strong> l'une des plus grandes médinas du monde, inscrite au patrimoine mondial de l'UNESCO. Ses milliers de ruelles se parcourent à pied, idéalement avec un guide pour ne pas s'y perdre.</p>
+<h3>Les incontournables</h3>
+<p>Les <strong>tanneries Chouara</strong>, avec leurs cuves de couleurs, se regardent depuis les terrasses des boutiques voisines. La <strong>médersa Bou Inania</strong> montre le meilleur du travail du bois, du stuc et du zellige. En fin de journée, la vue depuis les tombeaux mérinides offre un panorama sur toute la médina.</p>
+<h3>Les spécialités</h3>
+<p>Fès est réputée pour sa <strong>pastilla</strong> sucrée-salée, sa poterie bleue et son zellige, ces mosaïques de terre cuite émaillée taillées à la main.</p>
+<p>Fès se combine facilement avec Rabat, Meknès ou Chefchaouen. Dites-nous combien de jours vous avez, nous construisons l'itinéraire.</p>`,
+      en: `<p>Founded in the 9th century, Fez is home to <strong>Fez el-Bali</strong>, one of the largest medinas in the world and a UNESCO World Heritage site. Its thousands of alleys are explored on foot, ideally with a guide so you don't get lost.</p>
+<h3>Must-sees</h3>
+<p>The <strong>Chouara tanneries</strong>, with their vats of colour, are best viewed from the terraces of nearby shops. The <strong>Bou Inania madrasa</strong> shows the finest woodwork, stucco and zellige. At the end of the day, the view from the Marinid tombs offers a panorama over the whole medina.</p>
+<h3>Specialities</h3>
+<p>Fez is famous for its sweet-and-savoury <strong>pastilla</strong>, its blue pottery and its zellige, hand-cut glazed terracotta mosaics.</p>
+<p>Fez combines easily with Rabat, Meknes or Chefchaouen. Tell us how many days you have, and we will build the itinerary.</p>`
+    },
+    sources: []
+  },
+  {
+    slug: 'casablanca-au-dela-hassan-ii',
+    cat: 'villes',
+    date: '2026-11-16',
+    img: 'img/ville-casablanca.webp',
+    title: {
+      fr: 'Casablanca, bien plus qu’une ville d’arrivée',
+      en: 'Casablanca, much more than an arrival city'
+    },
+    excerpt: {
+      fr: 'Mosquée Hassan II, quartier des Habous, Corniche et poisson frais : nos idées pour une à deux journées.',
+      en: 'Hassan II Mosque, the Habous quarter, the Corniche and fresh fish: our ideas for one or two days.'
+    },
+    body: {
+      fr: `<p>Beaucoup de voyageurs atterrissent à Casablanca et repartent aussitôt. Dommage : la ville mérite une ou deux journées.</p>
+<h3>Nos incontournables</h3>
+<p>La <strong>mosquée Hassan II</strong>, construite en partie sur l'océan, est l'une des rares mosquées du Maroc ouvertes aux visiteurs non musulmans, lors de visites guidées. Le <strong>quartier des Habous</strong> est parfait pour flâner et acheter de l'artisanat ou des pâtisseries. Le centre-ville garde de beaux immeubles Art déco.</p>
+<p>En fin de journée, la <strong>Corniche d'Aïn Diab</strong> se prête à la promenade face à l'Atlantique, avant un dîner de poisson et de fruits de mer.</p>
+<h3>Le bon réflexe</h3>
+<p>Arriver à Casablanca après un long vol, c'est fatigant. Avec un chauffeur qui vous attend à l'aéroport Mohammed V et un logement prêt, votre séjour commence sereinement.</p>`,
+      en: `<p>Many travellers land in Casablanca and leave straight away. A shame: the city deserves one or two days.</p>
+<h3>Our must-sees</h3>
+<p>The <strong>Hassan II Mosque</strong>, partly built over the ocean, is one of the few mosques in Morocco open to non-Muslim visitors, on guided tours. The <strong>Habous quarter</strong> is perfect for strolling and buying crafts or pastries. The city centre still has fine Art Deco buildings.</p>
+<p>At the end of the day, the <strong>Aïn Diab Corniche</strong> is ideal for a walk along the Atlantic, before a seafood dinner.</p>
+<h3>A good habit</h3>
+<p>Arriving in Casablanca after a long flight is tiring. With a driver waiting at Mohammed V airport and your accommodation ready, your stay starts serenely.</p>`
+    },
+    sources: []
+  },
+  {
+    slug: 'desert-agafay-ou-merzouga',
+    cat: 'decouvrir',
+    date: '2026-11-15',
+    img: 'img/ville-desert.webp',
+    title: {
+      fr: 'Une nuit dans le désert : Agafay ou Merzouga ?',
+      en: 'A night in the desert: Agafay or Merzouga?'
+    },
+    excerpt: {
+      fr: 'Désert de pierres à une heure de Marrakech ou grandes dunes du Sahara : comment choisir selon votre temps.',
+      en: 'A stone desert an hour from Marrakech or the great Sahara dunes: how to choose depending on your time.'
+    },
+    body: {
+      fr: `<h3>Agafay : le désert à portée de Marrakech</h3>
+<p>À environ une heure de Marrakech, le désert d'Agafay est un plateau de pierres et de collines, avec l'Atlas en toile de fond. Idéal si vous avez peu de temps : quad, balade à dos de chameau au coucher du soleil, dîner sous tente et retour en ville le soir même, ou nuit en camp.</p>
+<h3>Merzouga : les grandes dunes du Sahara</h3>
+<p>Pour les dunes de sable de carte postale, direction l'<strong>Erg Chebbi</strong>, à Merzouga. La route depuis Marrakech est longue (une bonne journée), mais spectaculaire : col du Tizi n'Tichka, kasbahs, vallée du Dadès. Comptez au moins trois jours aller-retour, avec une nuit en bivouac au milieu des dunes.</p>
+<h3>Notre conseil</h3>
+<p>Un court séjour ? Choisissez Agafay. Une semaine ou plus ? Merzouga vaut le voyage. Dans les deux cas, prévoyez une veste : les nuits sont fraîches, même en été.</p>`,
+      en: `<h3>Agafay: the desert on Marrakech's doorstep</h3>
+<p>About an hour from Marrakech, the Agafay desert is a plateau of stones and hills, with the Atlas mountains as a backdrop. Ideal if you are short on time: quad biking, a camel ride at sunset, dinner in a tent and back in town the same evening, or a night at a camp.</p>
+<h3>Merzouga: the great Sahara dunes</h3>
+<p>For postcard sand dunes, head to <strong>Erg Chebbi</strong> in Merzouga. The drive from Marrakech is long (a full day) but spectacular: the Tizi n'Tichka pass, kasbahs, the Dades valley. Allow at least three days for the round trip, with a night in a camp among the dunes.</p>
+<h3>Our tip</h3>
+<p>A short stay? Choose Agafay. A week or more? Merzouga is worth the journey. Either way, bring a jacket: nights are cool, even in summer.</p>`
+    },
+    sources: []
+  },
+  {
+    slug: 'rabat-capitale-a-pied',
+    cat: 'decouvrir',
+    date: '2026-11-14',
+    img: 'img/ville-rabat.webp',
+    title: {
+      fr: 'Rabat, la capitale qui se visite à pied',
+      en: 'Rabat, the capital you can explore on foot'
+    },
+    excerpt: {
+      fr: 'Tour Hassan, Kasbah des Oudayas et jardins andalous : une journée paisible dans la capitale.',
+      en: 'Hassan Tower, the Kasbah of the Udayas and Andalusian gardens: a peaceful day in the capital.'
+    },
+    body: {
+      fr: `<p>Plus calme que Casablanca ou Marrakech, Rabat est une capitale verte et agréable, classée au patrimoine mondial de l'UNESCO.</p>
+<h3>Une journée à Rabat</h3>
+<p>Commencez par la <strong>tour Hassan</strong>, minaret inachevé du XIIe siècle, et le <strong>mausolée Mohammed V</strong> juste en face. Rejoignez ensuite la <strong>Kasbah des Oudayas</strong>, ses ruelles bleues et blanches et sa vue sur l'embouchure du Bouregreg. Les jardins andalous, juste en dessous, sont parfaits pour une pause.</p>
+<p>L'après-midi, flânez dans la médina, puis le long de la Corniche au coucher du soleil.</p>
+<h3>Facile à combiner</h3>
+<p>Rabat n'est qu'à une heure de Casablanca en train ou en voiture. Elle s'intègre très bien à un circuit des villes impériales avec Meknès et Fès.</p>`,
+      en: `<p>Calmer than Casablanca or Marrakech, Rabat is a green and pleasant capital, listed as a UNESCO World Heritage site.</p>
+<h3>A day in Rabat</h3>
+<p>Start with the <strong>Hassan Tower</strong>, an unfinished 12th-century minaret, and the <strong>Mohammed V Mausoleum</strong> just opposite. Then head to the <strong>Kasbah of the Udayas</strong>, with its blue-and-white alleys and views over the mouth of the Bouregreg. The Andalusian gardens just below are perfect for a break.</p>
+<p>In the afternoon, wander through the medina, then along the Corniche at sunset.</p>
+<h3>Easy to combine</h3>
+<p>Rabat is only an hour from Casablanca by train or car. It fits perfectly into an imperial cities tour with Meknes and Fez.</p>`
+    },
+    sources: []
+  }
+];

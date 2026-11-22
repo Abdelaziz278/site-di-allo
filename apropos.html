@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>À propos | DI'ALLO Conciergerie</title>
+<meta name="description" content="Une conciergerie de voyage née entre le Sénégal et le Maroc, fondée par Abdelaziz Diallo à Casablanca.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="DI'ALLO Conciergerie — accueil"><img src="img/logo-clair.png" alt="DI'ALLO Conciergerie" width="1112" height="248"></a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <div class="links" id="links">
+        <a href="index.html" data-page="accueil" data-i18n="nav.accueil">Accueil</a>
+        <a href="services.html" data-page="services" data-i18n="nav.services">Services</a>
+        <a href="galerie.html" data-page="galerie" data-i18n="nav.galerie">Galerie</a>
+        <a href="blog.html" data-page="blog" data-i18n="nav.blog">Blog</a>
+        <a href="apropos.html" data-page="apropos" class="actif" aria-current="page" data-i18n="nav.apropos">À propos</a>
+        <a href="contact.html" data-page="contact" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="lang" role="group" aria-label="Langue / Language">
+        <button type="button" id="lang-fr" aria-pressed="true">FR</button>
+        <button type="button" id="lang-en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="links">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span class="sr-only" data-i18n="nav.menu">Menu</span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <img class="bg" src="img/chameaux-agafay.webp" alt="">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="pa.eyebrow">À propos</p>
+      <h1 data-i18n="pa.title">Le Maroc vous attend. On s'occupe du reste.</h1>
+      <p class="sub" data-i18n="pa.lead">Dès la sortie de l'aéroport, vous savez qui vous attend, où vous allez et qui appeler si vos plans changent. C'est ce que nous organisons chez DI'ALLO Conciergerie.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap deux-col">
+      <div class="texte-long">
+        <p data-i18n="pa.p1">DI'ALLO Conciergerie est une conciergerie de voyage indépendante, spécialisée dans les séjours au Maroc. Hébergement, transferts, déplacements et activités sur place : vous nous dites ce dont vous avez besoin, et nous coordonnons les services qui vous conviennent. Que vous veniez en famille, pour le travail ou pour découvrir le pays, vous avez un seul interlocuteur, des premiers préparatifs jusqu'à votre retour.</p>
+      </div>
+      <div class="encadres">
+        <div class="encadre"><h3 data-i18n="pa.where.t">Basés à Casablanca</h3><p data-i18n="pa.where.d">Notre bureau est à Sidi Moumen. Nous organisons des séjours dans tout le Maroc : Casablanca, Marrakech, Agadir, Fès, Rabat, Tanger, Chefchaouen…</p></div>
+        <div class="encadre"><h3 data-i18n="pa.who.t">Des voyageurs du monde entier</h3><p data-i18n="pa.who.d">Sénégal, France, États-Unis… familles, couples, groupes d'amis, voyages d'affaires et voyages religieux.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="fondateur" id="fondateur">
+    <div class="wrap">
+      <div class="texte">
+        <p class="eyebrow" data-i18n="pa.f.eyebrow">Une conciergerie née entre le Sénégal et le Maroc</p>
+        <blockquote data-i18n="pa.f.quote">J'ai grandi au Sénégal, avec un père sénégalais et une mère marocaine, avant de m'installer au Maroc. Je sais ce que change le fait d'avoir quelqu'un sur place quand on prépare un voyage à distance : quelqu'un qui connaît les lieux, à qui demander si le quartier convient à votre famille, et qui peut vous aider si votre vol arrive plus tard que prévu. C'est avec cette idée que j'ai créé DI'ALLO Conciergerie.</blockquote>
+        <p class="signature"><span><strong>Abdelaziz Diallo</strong> · <span data-i18n="f.role">fondateur</span></span></p>
+      </div>
+      <div class="lecteur" id="lecteur">
+        <img src="img/poster-logo.webp" alt="">
+        <span class="duree">2 min 48</span>
+        <button type="button" class="play" id="lecteur-play">
+          <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg><span data-i18n="f.play">Voir notre présentation</span></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="carnet">
+    <div class="wrap">
+      <div class="carnet-head" style="margin-bottom:0">
+        <p class="eyebrow" data-i18n="pa.r.eyebrow">À votre façon</p>
+        <h2 data-i18n="pa.r.title">Un séjour qui vous ressemble</h2>
+      </div>
+      <div class="questions">
+        <div class="question"><span class="num">01</span><p data-i18n="pa.q1">Vous venez en famille et cherchez un appartement bien situé ?</p></div>
+        <div class="question"><span class="num">02</span><p data-i18n="pa.q2">Vous arrivez tard à Casablanca et souhaitez qu'un chauffeur vous attende ?</p></div>
+        <div class="question"><span class="num">03</span><p data-i18n="pa.q3">Vous préparez quelques jours à Marrakech ou à Agadir et voulez une excursion à votre rythme ?</p></div>
+      </div>
+      <p class="lead" data-i18n="pa.r.p">Nous partons de vos dates, de votre budget et de vos priorités pour vous proposer des solutions adaptées. Vous choisissez les services dont vous avez besoin. Nous les coordonnons avec nos partenaires sur place et restons joignables pendant tout votre séjour.</p>
+    </div>
+  </section>
+
+  <section class="promesses" aria-label="Nos engagements">
+    <div class="wrap">
+      <div class="promesse"><strong data-i18n="p1.t">Réactivité</strong><span data-i18n="p1.d">Une équipe joignable avant et pendant tout votre séjour, même si votre vol arrive tard.</span></div>
+      <div class="promesse"><strong data-i18n="p2.t">Confidentialité</strong><span data-i18n="p2.d">Vos demandes, vos dates et vos proches sont traités avec discrétion.</span></div>
+      <div class="promesse"><strong data-i18n="p3.t">Confort</strong><span data-i18n="p3.d">Aucun souci d'organisation à gérer sur place : seulement des souvenirs à garder.</span></div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <div class="cta-video">
+        <video id="cta-video" muted loop playsinline preload="none" poster="img/poster-logo.webp" aria-hidden="true">
+          <source src="video/logo-anim.mp4" type="video/mp4">
+        </video>
+      </div>
+      <h2 data-i18n-html="cta.title">DI'ALLO Conciergerie, <em>et vos voyages deviennent plus sereins.</em></h2>
+      <a class="btn btn-or" href="contact.html#devis" data-i18n="cta.btn">Parlons de votre séjour</a>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="wrap">
+    <div class="grille">
+      <div>
+        <a class="logo" href="index.html"><img src="img/logo-clair.png" alt="DI'ALLO Conciergerie" loading="lazy"></a>
+        <p data-i18n="pied.desc">Conciergerie de voyage indépendante, spécialisée dans les séjours au Maroc.</p>
+        <div class="reseaux">
+          <a href="https://www.instagram.com/di.alloconciergerie/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/profile.php?id=100081681618991" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg></a>
+          <a href="https://www.linkedin.com/company/di-alloconciergerie/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9h4v12H4zM6 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm4 6h4v1.7c.6-1 1.9-2 3.9-2C21 8.7 22 10.6 22 14v7h-4v-6.2c0-1.5 0-3.3-2-3.3s-2.3 1.6-2.3 3.2V21h-4z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3 data-i18n="pied.contact">Contact</h3>
+        <ul>
+          <li><a href="https://wa.me/212640872736" target="_blank" rel="noopener">+212 640 872 736</a></li>
+          <li><a href="https://wa.me/212630324799" target="_blank" rel="noopener">+212 630 324 799</a></li>
+          <li><a href="mailto:di.alloconciergerie@gmail.com">di.alloconciergerie@gmail.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="pied.liens">Plan du site</h3>
+        <ul>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="galerie.html" data-i18n="nav.galerie">Galerie</a></li>
+          <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="apropos.html" data-i18n="nav.apropos">À propos</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="pied.adresse">Adresse</h3>
+        <p>Résidence Khalil, Imm. 11, N°02 RDC<br>Sidi Moumen, 20402 Casablanca<br>Maroc</p>
+      </div>
+      <div>
+        <h3 data-i18n="pied.horaires">Horaires</h3>
+        <p data-i18n-html="pied.h">Lundi – samedi : 8 h – 21 h<br>Dimanche : sur WhatsApp</p>
+      </div>
+    </div>
+    <div class="bas">
+      <span>© <span id="annee">2026</span> DI'ALLO Conciergerie</span>
+      <span data-i18n="hero.slogan">Et vos voyages deviennent plus sereins</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-flottant wa-lien" href="https://wa.me/212640872736" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>
+</a>
+<script src="js/site.js"></script>
+
+<script type="module" src="js/devis.js"></script>
+</body>
+</html>
