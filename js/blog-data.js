@@ -11,6 +11,171 @@ window.BLOG_CATEGORIES = [
 
 window.BLOG_ARTICLES = [
   {
+    slug: 'reveillon-2027-maroc-desert-medina-ocean',
+    cat: 'evenements',
+    date: '2026-11-30',
+    img: 'img/galerie/feu-pleine-lune.webp',
+    title: {
+      fr: 'Réveillon 2027 au Maroc : désert, médina ou océan ?',
+      en: 'New Year’s Eve 2027 in Morocco: desert, medina or ocean?'
+    },
+    excerpt: {
+      fr: 'Le 31 décembre tombe un jeudi : un long week-end parfait pour fêter la nouvelle année sous les étoiles d’Agafay, dans un riad de Marrakech ou au soleil d’Agadir.',
+      en: '31 December falls on a Thursday: a perfect long weekend to see in the new year under the Agafay stars, in a Marrakech riad or in the Agadir sunshine.'
+    },
+    body: {
+      fr: `<p>Cette année, le 31 décembre tombe un jeudi. Avec le 1er janvier férié, beaucoup de voyageurs en profitent pour s'offrir un long week-end au Maroc. Trois ambiances s'offrent à vous.</p>
+<h3>Dans le désert d'Agafay, à 40 minutes de Marrakech</h3>
+<p>C'est la formule la plus demandée : un dîner sous tente, de la musique, un spectacle autour du feu et un ciel plein d'étoiles, sans faire des heures de route. On part en fin d'après-midi pour admirer le dernier coucher de soleil de l'année, et l'on peut dormir sur place ou rentrer à Marrakech dans la nuit.</p>
+<h3>Au cœur du Sahara, pour les plus aventuriers</h3>
+<p>Merzouga (dunes de l'Erg Chebbi) ou l'Erg Chegaga demandent plusieurs jours de route depuis Marrakech, mais le réveillon y prend une autre dimension : silence total, grandes dunes et lever de soleil du 1er janvier sur le sable. Comptez au moins trois à quatre jours.</p>
+<h3>En ville, entre riads et rooftops</h3>
+<p>Marrakech vit une vraie ambiance de fête : restaurants, rooftops, dîners dans les riads et animation autour de Jemaa el-Fna. En décembre, les journées restent douces, autour de 18 à 20 °C. Casablanca, Rabat ou Essaouira offrent aussi de belles soirées, plus calmes.</p>
+<h3>Au soleil, à Agadir</h3>
+<p>Pour fêter la nouvelle année en profitant de la plage l'après-midi, Agadir reste la ville la plus douce du pays en hiver, avec plus de 20 °C en journée.</p>
+<h3>Notre conseil</h3>
+<p>Les camps d'Agafay, les riads et les vols se remplissent dès la mi-décembre, et les prix montent à l'approche du 31. Habillez-vous chaudement pour la soirée dans le désert : les nuits peuvent descendre près de 0 °C. Dites-nous quelle ambiance vous tente : nous réservons le camp ou le restaurant, l'hébergement et les transferts aller-retour.</p>`,
+      en: `<p>This year, 31 December falls on a Thursday. With 1 January a public holiday, many travellers treat themselves to a long weekend in Morocco. There are three moods to choose from.</p>
+<h3>In the Agafay desert, 40 minutes from Marrakech</h3>
+<p>This is the most popular option: dinner in a tent, music, a show around the fire and a sky full of stars, without hours on the road. Leave in the late afternoon to watch the last sunset of the year, then sleep at the camp or head back to Marrakech during the night.</p>
+<h3>Deep in the Sahara, for the more adventurous</h3>
+<p>Merzouga (the Erg Chebbi dunes) or Erg Chegaga take several days on the road from Marrakech, but New Year's Eve there is something else: total silence, towering dunes and the first sunrise of the year over the sand. Allow at least three to four days.</p>
+<h3>In town, between riads and rooftops</h3>
+<p>Marrakech has a real party atmosphere: restaurants, rooftops, dinners in riads and the buzz around Jemaa el-Fna. In December, days stay mild, around 18 to 20 °C. Casablanca, Rabat and Essaouira also offer lovely, quieter evenings.</p>
+<h3>In the sun, in Agadir</h3>
+<p>If you want an afternoon on the beach before the countdown, Agadir is the mildest city in the country in winter, with daytime temperatures above 20 °C.</p>
+<h3>Our tip</h3>
+<p>Agafay camps, riads and flights fill up from mid-December, and prices rise as the 31st approaches. Dress warmly for the desert evening: nights can drop close to 0 °C. Tell us which mood appeals to you: we book the camp or restaurant, your accommodation and return transfers.</p>`
+    },
+    sources: [
+      { label: 'TourMaG, réveillon et fêtes de fin d’année au Maroc', url: 'https://www.tourmag.com/Reveillon-et-fetes-de-fin-d-annee-au-Maroc-entre-desert-montagnes-et-magie-de-Marrakech_a131680.html' },
+      { label: 'La Vie éco, destinations du Nouvel An', url: 'https://www.lavieeco.com/affaires/hors-cadre/nouvel-an-ces-destinations-pour-changer-lannee-autrement/' }
+    ]
+  },
+  {
+    slug: 'maroc-en-hiver-ou-trouver-le-soleil',
+    cat: 'decouvrir',
+    date: '2026-11-29',
+    cover: { lieu: 'Agadir · Dakhla', region: { fr: 'Le soleil d’hiver au Maroc', en: 'Winter sun in Morocco' } },
+    title: {
+      fr: 'Le Maroc en hiver : où trouver le soleil de décembre à février',
+      en: 'Morocco in winter: where to find the sun from December to February'
+    },
+    excerpt: {
+      fr: 'Plus de 20 °C à Agadir et à Dakhla, des journées douces à Marrakech : le Maroc reste une valeur sûre quand l’Europe grelotte.',
+      en: 'Over 20 °C in Agadir and Dakhla, mild days in Marrakech: Morocco is a safe bet when Europe is shivering.'
+    },
+    body: {
+      fr: `<p>À quelques heures de vol de Paris, Bruxelles ou Dakar, le Maroc garde un climat doux une bonne partie de l'hiver. Encore faut-il choisir la bonne région.</p>
+<h3>Agadir, la valeur sûre</h3>
+<p>Protégée par l'Atlas, Agadir affiche environ 21 à 23 °C l'après-midi en décembre, avec peu de pluie. Matins et soirées restent frais (10 à 14 °C) : prévoyez une veste. Idéal pour marcher sur la corniche, profiter de la marina et rayonner vers Taghazout, Paradise Valley ou Aglou.</p>
+<h3>Dakhla, le soleil presque garanti</h3>
+<p>Plus au sud, Dakhla connaît des journées de 19 à 23 °C et presque pas de pluie en décembre. Sa lagune est une référence mondiale du kitesurf, et le vent y souffle une grande partie de l'année. Un séjour à part, à combiner avec un vol direct depuis Casablanca.</p>
+<h3>Marrakech, douce le jour</h3>
+<p>À Marrakech, les journées tournent autour de 18 à 20 °C, souvent sous un grand ciel bleu. C'est la bonne saison pour visiter les palais, les jardins et la médina sans la chaleur de l'été. Les nuits sont fraîches : choisissez un riad bien chauffé.</p>
+<h3>Le désert, à condition de bien s'équiper</h3>
+<p>Agafay ou Merzouga se visitent très bien en hiver : journées agréables, ciel limpide pour les étoiles. En revanche, les nuits peuvent approcher 0 °C : bonnet et polaire sont indispensables.</p>
+<h3>À éviter si vous cherchez la chaleur</h3>
+<p>Le Moyen et le Haut Atlas (Ifrane, Azrou, Imlil) sont froids, souvent enneigés. Parfait pour voir la neige, beaucoup moins pour bronzer !</p>
+<p>Vous hésitez entre plusieurs villes ? Dites-nous vos dates et vos envies : nous vous proposons l'itinéraire le plus ensoleillé, avec l'hébergement et les transferts.</p>`,
+      en: `<p>Just a few hours' flight from Paris, Brussels or Dakar, Morocco stays mild for much of the winter. You simply need to pick the right region.</p>
+<h3>Agadir, the safe bet</h3>
+<p>Sheltered by the Atlas, Agadir sees around 21 to 23 °C in the afternoon in December, with little rain. Mornings and evenings stay cool (10 to 14 °C), so bring a jacket. Ideal for strolling the seafront, enjoying the marina and exploring Taghazout, Paradise Valley or Aglou.</p>
+<h3>Dakhla, almost guaranteed sunshine</h3>
+<p>Further south, Dakhla enjoys days of 19 to 23 °C and almost no rain in December. Its lagoon is a world-famous kitesurfing spot, with wind for much of the year. A trip of its own, easy to reach with a direct flight from Casablanca.</p>
+<h3>Marrakech, mild by day</h3>
+<p>In Marrakech, days hover around 18 to 20 °C, often under clear blue skies. It is the right season to visit the palaces, gardens and medina without the summer heat. Nights are cool, so choose a well-heated riad.</p>
+<h3>The desert, if you come prepared</h3>
+<p>Agafay and Merzouga are lovely in winter: pleasant days and crystal-clear skies for stargazing. Nights, however, can approach 0 °C, so a hat and a fleece are essential.</p>
+<h3>Avoid if you want warmth</h3>
+<p>The Middle and High Atlas (Ifrane, Azrou, Imlil) are cold and often snowy. Perfect for seeing snow, much less so for a tan!</p>
+<p>Torn between several cities? Tell us your dates and what you enjoy: we will suggest the sunniest itinerary, with accommodation and transfers.</p>`
+    },
+    sources: [
+      { label: 'Holafly, Agadir en décembre', url: 'https://esim.holafly.com/fr/conseils-voyage/agadir-decembre/' },
+      { label: 'Où et quand, Dakhla en décembre', url: 'https://www.ou-et-quand.net/partir/quand/afrique/maroc/dakhla/mois/decembre/' },
+      { label: 'Airalo, partir au Maroc en décembre', url: 'https://www.airalo.com/fr/blog/partir-au-maroc-en-decembre' }
+    ]
+  },
+  {
+    slug: 'neige-maroc-ifrane-michlifen-oukaimeden',
+    cat: 'decouvrir',
+    date: '2026-11-28',
+    cover: { lieu: 'Ifrane', region: { fr: 'Moyen Atlas · La neige au Maroc', en: 'Middle Atlas · Snow in Morocco' } },
+    title: {
+      fr: 'De la neige au Maroc ? Ifrane, Michlifen et Oukaïmeden',
+      en: 'Snow in Morocco? Ifrane, Michlifen and Oukaïmeden'
+    },
+    excerpt: {
+      fr: 'Forêts de cèdres sous la neige, luge et premières glissades : le Maroc a aussi son visage d’hiver, à quelques heures de Fès ou de Marrakech.',
+      en: 'Snow-covered cedar forests, sledging and first slides: Morocco has a winter face too, a few hours from Fez or Marrakech.'
+    },
+    body: {
+      fr: `<p>Beaucoup de nos clients sont surpris de l'apprendre : on peut toucher la neige au Maroc. De décembre à mars, avec un pic en janvier et février, le Moyen et le Haut Atlas se couvrent de blanc et attirent familles et curieux venus de tout le pays.</p>
+<h3>Ifrane, « la petite Suisse »</h3>
+<p>Construite dans les années 1930 comme station d'altitude, Ifrane surprend avec ses toits pentus, ses parcs et ses rues très propres. Sous la neige, la ville prend un air alpin. À environ une heure de Fès, elle se visite facilement à la journée.</p>
+<h3>Michlifen et la forêt d'Azrou</h3>
+<p>À quelques kilomètres d'Ifrane, Michlifen est une petite station : peu de remontées, mais un décor superbe au milieu des cèdres. Tout près, la forêt de cèdres d'Azrou abrite les singes magots, que l'on aperçoit souvent au bord de la route.</p>
+<h3>Oukaïmeden, la haute montagne près de Marrakech</h3>
+<p>Perchée vers 2 600 m d'altitude, à environ 75 km de Marrakech, Oukaïmeden est la plus haute station de ski d'Afrique. Elle est en pleine modernisation : un nouveau programme, confié en 2026 au français Poma, vise à en faire une destination ouverte toute l'année. L'enneigement varie beaucoup d'un hiver à l'autre : avant de partir skier, nous vérifions pour vous la neige et les remontées ouvertes. Même sans ski, luge, balades et cafés de montagne font une très belle journée.</p>
+<h3>Bien préparer sa sortie</h3>
+<p>Prévoyez des vêtements chauds et des chaussures adaptées. Les routes de montagne peuvent être fermées après de fortes chutes de neige : mieux vaut partir avec un chauffeur qui connaît la région. Nous organisons l'excursion à la journée depuis Fès ou Marrakech, ou un séjour de deux jours avec une nuit en chalet ou en hôtel.</p>`,
+      en: `<p>Many of our clients are surprised to learn it: you can play in the snow in Morocco. From December to March, peaking in January and February, the Middle and High Atlas turn white and draw families and the curious from all over the country.</p>
+<h3>Ifrane, the "little Switzerland"</h3>
+<p>Built in the 1930s as a mountain resort, Ifrane surprises visitors with its steep roofs, parks and spotless streets. Under the snow, the town looks almost Alpine. About an hour from Fez, it makes an easy day trip.</p>
+<h3>Michlifen and the Azrou forest</h3>
+<p>A few kilometres from Ifrane, Michlifen is a small resort: only a few lifts, but a stunning setting among the cedars. Nearby, the Azrou cedar forest is home to Barbary macaques, often spotted by the roadside.</p>
+<h3>Oukaïmeden, high mountains near Marrakech</h3>
+<p>Perched at around 2,600 m, about 75 km from Marrakech, Oukaïmeden is Africa's highest ski resort. It is being modernised: a new programme, awarded in 2026 to the French company Poma, aims to make it a year-round destination. Snow cover varies a lot from one winter to the next, so before you go skiing we check the snow and which lifts are open. Even without skiing, sledging, walks and mountain cafés make for a great day out.</p>
+<h3>Planning your trip</h3>
+<p>Bring warm clothes and suitable shoes. Mountain roads can close after heavy snowfall, so it is best to travel with a driver who knows the area. We organise day trips from Fez or Marrakech, or a two-day stay with a night in a chalet or hotel.</p>`
+    },
+    sources: [
+      { label: 'TelQuel, six destinations marocaines sous la neige', url: 'https://telquel.ma/2026/01/20/cap-sur-la-neige-six-destinations-marocaines-a-redecouvrir_1971300' },
+      { label: 'Médias24, la transformation d’Oukaïmeden confiée à Poma', url: 'https://medias24.com/2026/06/25/la-transformation-de-la-station-de-loukaimeden-enfin-attribuee-au-francais-poma-sas-pour-11737-mdh-1708255/' },
+      { label: 'Le Matin, premières neiges à Oukaïmeden et Michlifen', url: 'https://lematin.ma/regions/oukaimeden-michlifen-boulemane-premieres-neiges-premiers-visiteurs/318680' }
+    ]
+  },
+  {
+    slug: 'yennayer-2977-nouvel-an-amazigh',
+    cat: 'actualites',
+    date: '2026-11-27',
+    img: 'img/galerie/ait-ben-haddou.webp',
+    title: {
+      fr: 'Yennayer 2977 : le Nouvel An amazigh, le 14 janvier',
+      en: 'Yennayer 2977: the Amazigh New Year on 14 January'
+    },
+    excerpt: {
+      fr: 'Jour férié depuis 2024, Yennayer se fête en famille autour de la tagoula et de son noyau porte-bonheur. En 2027, il tombe un jeudi.',
+      en: 'A public holiday since 2024, Yennayer is celebrated with family around tagoula and its lucky date pit. In 2027 it falls on a Thursday.'
+    },
+    body: {
+      fr: `<p>Le 14 janvier, le Maroc fête Id Yennayer, le Nouvel An amazigh. Le jeudi 14 janvier 2027 marquera l'entrée dans l'année 2977 du calendrier amazigh. Cette fête liée aux cycles agricoles est un jour férié et payé depuis 2024, après une décision royale de mai 2023.</p>
+<h3>Une fête de la terre et du partage</h3>
+<p>Yennayer célèbre la nouvelle saison agricole et l'espoir de bonnes récoltes. On se souhaite « Asseggas ameggaz » (bonne année) et, selon la tradition, on laisse la table bien garnie pour que l'abondance dure toute l'année.</p>
+<h3>La tagoula et son noyau porte-bonheur</h3>
+<p>Le plat phare est la tagoula, une bouillie d'orge ou de maïs servie avec du smen (beurre clarifié), de l'huile d'argan ou d'olive et du miel. On y cache un noyau de datte, parfois une amande : celui qui le trouve est promis à une année chanceuse. Dans la région de Tafraout, on prépare aussi l'ourkimen, un plat de légumineuses et de céréales mijoté toute la nuit.</p>
+<h3>Où vivre Yennayer ?</h3>
+<p>La fête est particulièrement vivante dans le Souss, autour d'Agadir et de Tiznit, ainsi que dans l'Atlas. Concerts, marchés artisanaux et animations s'y organisent souvent, et de nombreux restaurants proposent des menus spéciaux.</p>
+<h3>Notre conseil</h3>
+<p>Un séjour à Agadir mi-janvier permet de combiner soleil d'hiver et découverte de cette tradition. Nous pouvons vous organiser un repas de Yennayer chez l'habitant ou dans une maison d'hôtes, avec les transferts.</p>`,
+      en: `<p>On 14 January, Morocco celebrates Id Yennayer, the Amazigh New Year. Thursday 14 January 2027 will mark the start of the year 2977 in the Amazigh calendar. Rooted in the farming cycle, the celebration has been a paid public holiday since 2024, following a royal decision in May 2023.</p>
+<h3>A celebration of the land and of sharing</h3>
+<p>Yennayer celebrates the new farming season and the hope of a good harvest. People wish each other "Asseggas ameggaz" (happy new year) and, by tradition, leave the table well stocked so that abundance lasts all year.</p>
+<h3>Tagoula and its lucky date pit</h3>
+<p>The signature dish is tagoula, a barley or corn porridge served with smen (clarified butter), argan or olive oil and honey. A date pit, or sometimes an almond, is hidden inside: whoever finds it can look forward to a lucky year. In the Tafraout region, families also prepare ourkimen, a dish of pulses and grains simmered all night.</p>
+<h3>Where to experience Yennayer?</h3>
+<p>Celebrations are especially lively in the Souss region, around Agadir and Tiznit, and in the Atlas. Concerts, craft markets and events are often held there, and many restaurants offer special menus.</p>
+<h3>Our tip</h3>
+<p>A stay in Agadir in mid-January lets you combine winter sunshine with this tradition. We can arrange a Yennayer meal with a local family or in a guesthouse, including transfers.</p>`
+    },
+    sources: [
+      { label: 'Le Matin, premier Yennayer férié', url: 'https://lematin.ma/nation/le-nouvel-an-amazigh-celebre-ce-dimanche-au-maroc/208719' },
+      { label: 'Yabiladi, la tagoula de Yennayer', url: 'https://en.yabiladi.com/articles/details/158332/yennayer-tagoula-ancestral-specialty-amazigh.html' },
+      { label: 'Hespress, les rituels d’Id Yennayer', url: 'https://fr.hespress.com/297538-assegas-amegaz-2973-id-yennayer-celebre-au-maroc-en-bonne-et-due-forme.html' }
+    ]
+  },
+  {
     slug: 'tanger-ville-du-detroit',
     cat: 'villes',
     date: '2026-11-22',
