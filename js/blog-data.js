@@ -56,6 +56,7 @@ window.BLOG_ARTICLES = [
     slug: 'maroc-en-hiver-ou-trouver-le-soleil',
     cat: 'decouvrir',
     date: '2026-11-29',
+    img: 'https://images.pexels.com/photos/30557503/pexels-photo-30557503.jpeg?auto=compress&cs=tinysrgb&w=1400',
     cover: { lieu: 'Agadir · Dakhla', region: { fr: 'Le soleil d’hiver au Maroc', en: 'Winter sun in Morocco' } },
     title: {
       fr: 'Le Maroc en hiver : où trouver le soleil de décembre à février',
@@ -94,13 +95,15 @@ window.BLOG_ARTICLES = [
     sources: [
       { label: 'Holafly, Agadir en décembre', url: 'https://esim.holafly.com/fr/conseils-voyage/agadir-decembre/' },
       { label: 'Où et quand, Dakhla en décembre', url: 'https://www.ou-et-quand.net/partir/quand/afrique/maroc/dakhla/mois/decembre/' },
-      { label: 'Airalo, partir au Maroc en décembre', url: 'https://www.airalo.com/fr/blog/partir-au-maroc-en-decembre' }
+      { label: 'Airalo, partir au Maroc en décembre', url: 'https://www.airalo.com/fr/blog/partir-au-maroc-en-decembre' },
+      { label: 'Photo : Moussa Idrissi, Pexels', url: 'https://www.pexels.com/photo/sunny-day-at-agadir-beach-with-visitors-30557503/' }
     ]
   },
   {
     slug: 'neige-maroc-ifrane-michlifen-oukaimeden',
     cat: 'decouvrir',
     date: '2026-11-28',
+    img: 'https://images.pexels.com/photos/29801781/pexels-photo-29801781.jpeg?auto=compress&cs=tinysrgb&w=1400',
     cover: { lieu: 'Ifrane', region: { fr: 'Moyen Atlas · La neige au Maroc', en: 'Middle Atlas · Snow in Morocco' } },
     title: {
       fr: 'De la neige au Maroc ? Ifrane, Michlifen et Oukaïmeden',
@@ -133,7 +136,8 @@ window.BLOG_ARTICLES = [
     sources: [
       { label: 'TelQuel, six destinations marocaines sous la neige', url: 'https://telquel.ma/2026/01/20/cap-sur-la-neige-six-destinations-marocaines-a-redecouvrir_1971300' },
       { label: 'Médias24, la transformation d’Oukaïmeden confiée à Poma', url: 'https://medias24.com/2026/06/25/la-transformation-de-la-station-de-loukaimeden-enfin-attribuee-au-francais-poma-sas-pour-11737-mdh-1708255/' },
-      { label: 'Le Matin, premières neiges à Oukaïmeden et Michlifen', url: 'https://lematin.ma/regions/oukaimeden-michlifen-boulemane-premieres-neiges-premiers-visiteurs/318680' }
+      { label: 'Le Matin, premières neiges à Oukaïmeden et Michlifen', url: 'https://lematin.ma/regions/oukaimeden-michlifen-boulemane-premieres-neiges-premiers-visiteurs/318680' },
+      { label: 'Photo : Moussa Idrissi, Pexels', url: 'https://www.pexels.com/photo/charming-snow-covered-house-in-ifrane-morocco-29801781/' }
     ]
   },
   {
@@ -248,6 +252,7 @@ window.BLOG_ARTICLES = [
     slug: 'aglou-plage-grottes-pecheurs',
     cat: 'decouvrir',
     date: '2026-11-21',
+    img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sunset_at_Aglou_Beach_-_panoramio.jpg?width=1400',
     cover: { lieu: 'Aglou', region: { fr: 'Sud · Près de Tiznit', en: 'South · Near Tiznit' } },
     title: { fr: 'Aglou, la plage tranquille et ses grottes de pêcheurs', en: 'Aglou, the quiet beach and its fishermen’s caves' },
     excerpt: {
@@ -273,13 +278,15 @@ window.BLOG_ARTICLES = [
     sources: [
       { label: 'Maroc.ma, la plage Sidi Moussa Aglou', url: 'https://maroc.ma/fr/actualites/la-plage-sidi-moussa-aglou-une-destination-prisee-pour-sa-beaute-naturelle-et-sa-tranquillite' },
       { label: 'Routard, Aglou', url: 'https://www.routard.com/fr/guide/afrique/maroc/cote-atlantique/aglou' },
-      { label: 'Aujourd’hui le Maroc, les grottes d’Aglou', url: 'https://aujourdhui.ma/?p=123750' }
+      { label: 'Aujourd’hui le Maroc, les grottes d’Aglou', url: 'https://aujourdhui.ma/?p=123750' },
+      { label: 'Photo : Angela Stefanoni, Wikimedia Commons (licence libre)', url: 'https://commons.wikimedia.org/wiki/File:Sunset_at_Aglou_Beach_-_panoramio.jpg' }
     ]
   },
   {
     slug: 'tamaris-dar-bouazza-plages',
     cat: 'decouvrir',
     date: '2026-11-20',
+    img: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tamaris_beach,_Dar_bouazza.JPG?width=1400',
     cover: { lieu: 'Tamaris', region: { fr: 'Dar Bouazza · Casablanca', en: 'Dar Bouazza · Casablanca' } },
     title: { fr: 'Tamaris, la plage des Casablancais à 20 minutes de la ville', en: 'Tamaris, Casablanca’s beach 20 minutes from the city' },
     excerpt: {
@@ -305,7 +312,8 @@ window.BLOG_ARTICLES = [
     sources: [
       { label: 'Le360, les plages de Tamaris en 2026', url: 'https://fr.le360.ma/societe/a-tamaris-les-plages-se-reinventent-avec-wi-fi-gratuit-piscine-et-nouveaux-services_NOWOR7XNP5CTVE3M2MALV7Q3BE/' },
       { label: 'Le Matin, Dar Bouazza', url: 'https://lematin.ma/journal/2009/Dar-Bouazza_Le-nouvel-eden-des-Casablancais/121320.html' },
-      { label: 'Wikipédia, Dar Bouazza', url: 'https://www.wikipedia.org/wiki/Dar_Bouazza' }
+      { label: 'Wikipédia, Dar Bouazza', url: 'https://www.wikipedia.org/wiki/Dar_Bouazza' },
+      { label: 'Photo : Fabien Barbier, Wikimedia Commons (licence libre)', url: 'https://commons.wikimedia.org/wiki/File:Tamaris_beach,_Dar_bouazza.JPG' }
     ]
   },
   {

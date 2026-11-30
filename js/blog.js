@@ -20,10 +20,14 @@
   const ui = (k) => UI[L()][k];
 
   /* Visuel : photo si disponible, sinon une couverture typographique (nom du lieu + région) */
-  function visuel(a, cls) {
-    if (a.img) return `<div class="${cls}"><img src="${esc(a.img)}" alt="" loading="lazy"></div>`;
+  function couverture(a) {
     const c = a.cover || {};
-    return `<div class="${cls} couverture"><span class="cv-lieu">${esc(c.lieu || tx(a.title))}</span>${c.region ? `<span class="cv-region">${esc(tx(c.region))}</span>` : ''}</div>`;
+    return `<span class="cv-lieu">${esc(c.lieu || tx(a.title))}</span>${c.region ? `<span class="cv-region">${esc(tx(c.region))}</span>` : ''}`;
+  }
+  function visuel(a, cls) {
+    /* Si la photo ne se charge pas, on affiche la couverture typographique à la place */
+    if (a.img) return `<div class="${cls}"><img src="${esc(a.img)}" alt="${esc(tx(a.title))}" loading="lazy" data-fb="${esc(couverture(a))}" onerror="var d=this.parentNode;d.classList.add('couverture');d.innerHTML=this.dataset.fb;"></div>`;
+    return `<div class="${cls} couverture">${couverture(a)}</div>`;
   }
   function card(a, big) {
     return `<article class="blog-carte${big ? ' grande' : ''}">
