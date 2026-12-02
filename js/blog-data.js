@@ -11,6 +11,55 @@ window.BLOG_CATEGORIES = [
 
 window.BLOG_ARTICLES = [
   {
+    slug: 'chefchaouen-en-hiver-perle-bleue-du-rif',
+    cat: 'villes',
+    date: '2026-12-02',
+    img: 'img/galerie/chefchaouen.webp',
+    cover: { lieu: 'Chefchaouen', region: { fr: 'Montagnes du Rif · La perle bleue', en: 'Rif Mountains · The blue pearl' } },
+    title: {
+      fr: 'Chefchaouen en hiver : la perle bleue du Rif, au calme',
+      en: 'Chefchaouen in winter: the blue pearl of the Rif, without the crowds'
+    },
+    excerpt: {
+      fr: 'Ruelles bleues sans la foule, soirées au coin du feu et randonnées vers Akchour : l’hiver est une belle saison pour découvrir Chefchaouen autrement.',
+      en: 'Blue alleys without the crowds, cosy evenings and hikes towards Akchour: winter is a lovely season to see Chefchaouen in a different light.'
+    },
+    body: {
+      fr: `<p>Accrochée aux montagnes du Rif, Chefchaouen est l'une des villes les plus photographiées du Maroc. Fondée en 1471 par Ali Ben Rachid comme une petite forteresse, elle séduit aujourd'hui par ses ruelles peintes de toutes les nuances de bleu. Et si vous la découvriez en hiver ?</p>
+<h3>Pourquoi venir en hiver</h3>
+<p>De décembre à février, les groupes se font plus rares et la médina retrouve son rythme tranquille. Les journées sont fraîches, autour de 15 °C en moyenne, souvent lumineuses entre deux averses, et les soirées sont froides. C'est le moment idéal pour flâner sans se presser, prendre ses photos sans la foule et profiter d'un riad chaleureux une fois la nuit tombée.</p>
+<h3>Se perdre dans la médina bleue</h3>
+<p>Le cœur de la ville bat sur la place Outa el-Hammam, bordée par la Grande Mosquée et par la kasbah. Cette ancienne citadelle en pisé abrite un petit musée et un jardin, et ses tours offrent une jolie vue sur les toits. Pourquoi tout ce bleu ? Les explications varient selon les habitants. Le mieux reste de monter et descendre les ruelles au hasard, entre portes ornées, escaliers et boutiques d'artisans.</p>
+<h3>Ras El Maa et la mosquée espagnole</h3>
+<p>Juste à l'est de la médina, la source de Ras El Maa alimentait autrefois la ville : on y voit encore un vieux moulin et un petit pont. De là, un sentier grimpe en une demi-heure environ jusqu'à la mosquée espagnole, construite dans les années 1920 sur la colline. Aujourd'hui inutilisée, elle est devenue le belvédère préféré des visiteurs pour admirer le coucher de soleil sur la ville bleue.</p>
+<h3>Akchour et le parc de Talassemtane</h3>
+<p>La ville est la porte d'entrée du parc national de Talassemtane, environ 580 km² de montagnes, de gorges et de forêts. À moins d'une heure de route, Akchour est le départ des randonnées vers ses cascades et vers le Pont de Dieu, une arche naturelle au-dessus de la rivière. En hiver, l'eau est abondante et les paysages très verts, mais les passages en bord de rivière peuvent devenir glissants après la pluie : partez bien chaussé, de préférence avec un guide.</p>
+<h3>Que goûter et que rapporter</h3>
+<p>Ne repartez pas sans goûter le jben, le fromage frais de chèvre de la région, servi au petit-déjeuner avec de l'huile d'olive et du pain ou des msemen. Par temps frais, une bissara, la soupe de fèves bien chaude, fait toujours plaisir. Côté souvenirs, la médina regorge de tissages et de couvertures en laine du Rif.</p>
+<h3>Notre conseil</h3>
+<p>Chefchaouen se trouve à un peu plus de deux heures de Tanger et à moins de quatre heures de Fès : elle s'intègre facilement à un circuit dans le nord du Maroc. Prévoyez au moins deux nuits pour profiter de la médina et d'Akchour, et emportez une veste chaude et de bonnes chaussures. Nous organisons votre chauffeur depuis Tanger, Fès ou Casablanca, réservons un riad confortable et chauffé, et vous trouvons un guide pour la randonnée. Dites-nous vos dates, nous construisons le séjour.</p>`,
+      en: `<p>Clinging to the Rif Mountains, Chefchaouen is one of the most photographed towns in Morocco. Founded in 1471 by Ali Ben Rachid as a small fortress, it now charms visitors with its alleys painted in every shade of blue. Why not discover it in winter?</p>
+<h3>Why come in winter</h3>
+<p>From December to February, tour groups thin out and the medina slips back into its quiet rhythm. Days are cool, around 15 °C on average, often bright between showers, and evenings are cold. It is the perfect time to wander at your own pace, take photos without the crowds and enjoy a cosy riad once night falls.</p>
+<h3>Getting lost in the blue medina</h3>
+<p>The heart of town is Outa el-Hammam square, lined by the Great Mosque and the kasbah. This old rammed-earth citadel houses a small museum and a garden, and its towers offer a lovely view over the rooftops. Why all the blue? Explanations vary depending on who you ask. The best plan is to wander up and down the alleys, between decorated doors, stairways and craft shops.</p>
+<h3>Ras El Maa and the Spanish Mosque</h3>
+<p>Just east of the medina, the Ras El Maa spring once supplied the town with water: an old mill and a small bridge still stand there. From there, a path climbs for about half an hour to the Spanish Mosque, built in the 1920s on the hillside. No longer in use, it has become visitors' favourite viewpoint for watching the sun set over the blue town.</p>
+<h3>Akchour and Talassemtane National Park</h3>
+<p>The town is the gateway to Talassemtane National Park, some 580 km² of mountains, gorges and forests. Less than an hour's drive away, Akchour is the starting point for hikes to its waterfalls and to God's Bridge, a natural arch above the river. In winter the water is plentiful and the landscape very green, but riverside paths can become slippery after rain: wear good shoes and ideally go with a guide.</p>
+<h3>What to taste and take home</h3>
+<p>Don't leave without tasting jben, the region's fresh goat's cheese, served at breakfast with olive oil and bread or msemen. On a chilly day, a hot bowl of bissara, the broad bean soup, always hits the spot. For souvenirs, the medina is full of weaving and wool blankets from the Rif.</p>
+<h3>Our tip</h3>
+<p>Chefchaouen is a little over two hours from Tangier and under four hours from Fez, so it fits easily into a tour of northern Morocco. Allow at least two nights to enjoy both the medina and Akchour, and pack a warm jacket and good shoes. We arrange your driver from Tangier, Fez or Casablanca, book a comfortable heated riad and find you a guide for the hike. Tell us your dates and we will build your stay.</p>`
+    },
+    sources: [
+      { label: 'Wikipédia, Chefchaouen (histoire, médina, Ras El Maa)', url: 'https://en.wikipedia.org/wiki/Chefchaouen' },
+      { label: 'Lonely Planet, parc national de Talassemtane', url: 'https://www.lonelyplanet.com/destinations/morocco/talassemtane-national-park' },
+      { label: 'Fondation Slow Food, le jben de chèvre de Chefchaouen', url: 'https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/chefchaouen-goats-jben/' },
+      { label: 'Kimkim, se rendre à Chefchaouen', url: 'https://kimkim.com/ab/getting-to-chefchaouen' }
+    ]
+  },
+  {
     slug: 'reveillon-2027-maroc-desert-medina-ocean',
     cat: 'evenements',
     date: '2026-11-30',
