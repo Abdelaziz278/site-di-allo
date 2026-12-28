@@ -11,6 +11,51 @@ window.BLOG_CATEGORIES = [
 
 window.BLOG_ARTICLES = [
   {
+    slug: 'halieutis-2027-agadir-salon-peche',
+    cat: 'corporate',
+    date: '2026-12-28',
+    img: 'img/galerie/marina-agadir.webp',
+    cover: { lieu: 'Halieutis 2027', region: { fr: 'Agadir · 28-31 janvier 2027', en: 'Agadir · 28-31 January 2027' } },
+    title: {
+      fr: 'Halieutis 2027 : le salon de la pêche et de l’aquaculture revient à Agadir',
+      en: 'Halieutis 2027: the fishing and aquaculture show returns to Agadir'
+    },
+    excerpt: {
+      fr: 'Du 28 au 31 janvier 2027, Agadir accueille la 8e édition d’Halieutis, avec près de 600 exposants venus de 59 pays. Nos repères pour préparer votre venue et profiter de la ville.',
+      en: 'From 28 to 31 January 2027, Agadir hosts the 8th edition of Halieutis, with nearly 600 exhibitors from 59 countries. Our tips to plan your trip and make the most of the city.'
+    },
+    body: {
+      fr: `<p>Fin janvier, Agadir devient le rendez-vous des professionnels de la mer. Armateurs, industriels de la transformation, aquaculteurs, chercheurs et délégations étrangères s'y retrouvent pour Halieutis, le grand salon marocain de la pêche maritime et de l'aquaculture. Une semaine qui se prépare dès maintenant.</p>
+<h3>Un rendez-vous biennal devenu incontournable</h3>
+<p>Organisé tous les deux ans par l'Association du Salon Halieutis, en lien avec le département de la Pêche maritime, le salon tiendra sa 8e édition du 28 au 31 janvier 2027 au parc des expositions d'Agadir. Le chemin parcouru est impressionnant : la première édition, en 2011, réunissait un peu plus de 200 exposants de 30 pays. Cette année, les organisateurs annoncent près de 600 exposants venus de 59 pays, dont 24 pays africains, et 95 % des surfaces étaient déjà réservées début décembre.</p>
+<h3>Cinq halls et un thème d'actualité</h3>
+<p>Le salon s'étend sur un site de 7 hectares, avec 20 000 m² de halls répartis en cinq espaces : institutionnel, valorisation et process, aquaculture, international, flotte et engins. Le thème retenu, « souveraineté alimentaire et durabilité des ressources halieutiques », sera au cœur de deux journées de conférences portées par un comité scientifique présidé par le directeur de l'Institut national de recherche halieutique, avec notamment des intervenants de la FAO.</p>
+<h3>Rencontres d'affaires et nouveautés</h3>
+<p>Nouveauté de cette édition : une application permettra de repérer les exposants, de consulter le programme et de planifier ses rendez-vous B2B. Un espace extérieur dédié aux rencontres, un food court et un village des enfants consacré à la protection des océans complètent le parcours. Un conseil : fixez vos rendez-vous avant d'arriver, les agendas se remplissent vite.</p>
+<h3>Agadir après le salon</h3>
+<p>En janvier, Agadir profite d'un hiver doux et souvent ensoleillé. Entre deux journées de salon, offrez-vous une promenade sur la corniche ou à la marina, un dîner de poisson frais près du port, la montée à la kasbah d'Agadir Oufella pour le coucher de soleil, ou une escapade vers les plages de Taghazout et la vallée du Paradis, dans l'arrière-pays.</p>
+<h3>Notre conseil</h3>
+<p>Pendant un salon de cette ampleur, les hôtels d'Agadir affichent vite complet : mieux vaut réserver dès maintenant. DI'ALLO Conciergerie s'occupe de votre hébergement, de vos transferts depuis l'aéroport d'Agadir-Al Massira, d'un chauffeur à disposition pour vos navettes vers le parc des expositions et vos rendez-vous, et peut organiser un dîner d'affaires ou une sortie pour vos invités. Que vous veniez seul ou en délégation, écrivez-nous : nous préparons votre séjour sur mesure.</p>`,
+      en: `<p>At the end of January, Agadir becomes the meeting point for seafood and marine professionals. Shipowners, processors, fish farmers, researchers and foreign delegations gather there for Halieutis, Morocco's major show for sea fishing and aquaculture. It is a week worth preparing for right now.</p>
+<h3>A biennial event that has become a must</h3>
+<p>Held every two years by the Halieutis Show Association, together with Morocco's maritime fisheries department, the show will hold its 8th edition from 28 to 31 January 2027 at the Agadir exhibition centre. It has come a long way: the first edition, in 2011, brought together just over 200 exhibitors from 30 countries. This time, the organisers announce nearly 600 exhibitors from 59 countries, including 24 African nations, and 95% of the exhibition space was already booked in early December.</p>
+<h3>Five halls and a timely theme</h3>
+<p>The show covers a 7-hectare site, with 20,000 m² of halls split into five areas: institutional, processing and added value, aquaculture, international, and fleet and gear. The chosen theme, "food sovereignty and the sustainability of fishery resources", will be at the heart of two days of conferences led by a scientific committee chaired by the head of the National Institute for Fisheries Research, with speakers from the FAO among others.</p>
+<h3>Business meetings and what's new</h3>
+<p>New this year: an app will let you locate exhibitors, browse the programme and schedule your B2B meetings. An outdoor networking area, a food court and a children's village devoted to ocean protection round off the visit. Our tip: book your meetings before you arrive, as diaries fill up fast.</p>
+<h3>Agadir beyond the show</h3>
+<p>In January, Agadir enjoys a mild and often sunny winter. Between two days at the show, treat yourself to a stroll along the seafront or the marina, a fresh fish dinner near the port, the climb to the Agadir Oufella kasbah at sunset, or a trip to the beaches of Taghazout and to Paradise Valley in the hinterland.</p>
+<h3>Our advice</h3>
+<p>During a show of this size, Agadir's hotels fill up quickly, so it is best to book now. DI'ALLO Conciergerie takes care of your accommodation, your transfers from Agadir-Al Massira airport, a private driver for your shuttles to the exhibition centre and your meetings, and can arrange a business dinner or an outing for your guests. Whether you are coming alone or as a delegation, get in touch: we will tailor your stay.</p>`
+    },
+    sources: [
+      { label: 'Salon Halieutis, site officiel (8e édition, 28-31 janvier 2027)', url: 'https://www.salonhalieutis.com/' },
+      { label: 'Le Desk, le salon Halieutis du 28 au 31 janvier 2027', url: 'https://ledesk.ma/2026/12/09/le-salon-halieutis-aura-lieu-du-28-au-31-janvier-2027-a-agadir/' },
+      { label: 'Finances News Hebdo, Halieutis 2027 à Agadir', url: 'https://fnh.ma/articles/halieutis-2027-agadir-prepare-une-8e-edition-record-autour-de-la-souverainete-alimentaire' },
+      { label: 'La Vie éco, 585 exposants de 59 pays', url: 'https://www.lavieeco.com/affaires/halieutis-2027-agadir-accueillera-585-exposants-issus-de-59-pays' }
+    ]
+  },
+  {
     slug: 'voyager-maroc-ramadan-2027',
     cat: 'actualites',
     date: '2026-12-09',
