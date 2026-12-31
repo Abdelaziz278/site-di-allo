@@ -412,3 +412,16 @@ footer.pied { background: var(--noir); color: rgba(249,245,239,.75); padding: 64
   .villes > .ville-carte:last-child:nth-child(3n+1) .photo { aspect-ratio: auto; min-height: 240px; }
   .villes > .ville-carte:last-child:nth-child(3n+1) .corps { align-content: center; padding: 30px 36px; }
 }
+
+/* Vœux de fin d'année (affiché jusqu'au 31 janvier 2027, voir js/site.js) */
+.voeux { position: fixed; right: 18px; bottom: 92px; z-index: 60; width: min(380px, calc(100vw - 40px)); background: var(--noir); color: var(--creme); border: 1px solid rgba(184,151,90,.45); border-radius: var(--r); padding: 22px 22px 20px; box-shadow: 0 18px 50px rgba(0,0,0,.35); animation: voeux-in .5s ease-out both; }
+.voeux .eyebrow { color: var(--or); font-size: 12px; }
+.voeux h2 { font-size: 28px; margin: 8px 0 10px; color: var(--creme); }
+.voeux h2 em { color: var(--or); font-style: normal; }
+.voeux p { margin: 0 0 16px; font-size: 15px; line-height: 1.55; color: rgba(249,245,239,.85); font-weight: 300; }
+.voeux .signe { font-family: var(--display); color: var(--or); font-size: 16px; margin-bottom: 16px; }
+.voeux .btn { padding: 11px 20px; font-size: 15px; }
+.voeux .fermer { position: absolute; top: 10px; right: 10px; width: 34px; height: 34px; border-radius: 50%; background: none; border: 0; color: rgba(249,245,239,.7); font-size: 22px; line-height: 1; cursor: pointer; }
+.voeux .fermer:hover { color: var(--or); }
+@keyframes voeux-in { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@media (max-width: 560px) { .voeux { right: 12px; left: 12px; bottom: 86px; width: auto; padding: 16px 16px 14px; } .voeux .eyebrow { display: none; } .voeux h2 { font-size: 22px; margin: 0 36px 8px 0; } .voeux p { font-size: 14px; margin-bottom: 12px; } .voeux .signe { font-size: 15px; margin-bottom: 12px; } }

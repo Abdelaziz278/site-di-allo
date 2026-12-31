@@ -199,4 +199,36 @@ function initYT(root) {
 window.initYT = initYT;
 initYT();
 
+/* ---------- Vœux de fin d'année : affichés jusqu'au 31 janvier 2027 inclus ---------- */
+(function () {
+  if (new Date() > new Date('2027-01-31T23:59:59')) return;
+  try { if (localStorage.getItem('diallo_voeux_2027') === 'ferme') return; } catch (e) {}
+  const TX = {
+    fr: { eyebrow: 'Fin d\u2019année 2026', title: 'Belle et heureuse <em>année 2027</em>',
+      text: 'Merci pour votre confiance en 2026. Que 2027 vous apporte de beaux voyages, des découvertes et des moments partagés. Au Maroc, nous restons à vos côtés pour préparer vos prochains séjours.',
+      signe: 'Abdelaziz et DI\u2019ALLO Conciergerie', cta: 'Préparer mon séjour 2027', close: 'Fermer le message' },
+    en: { eyebrow: 'End of 2026', title: 'Happy <em>New Year 2027</em>',
+      text: 'Thank you for your trust in 2026. May 2027 bring you wonderful trips, discoveries and shared moments. Here in Morocco, we remain by your side to plan your next stays.',
+      signe: 'Abdelaziz and DI\u2019ALLO Conciergerie', cta: 'Plan my 2027 trip', close: 'Close message' }
+  };
+  const box = document.createElement('aside');
+  box.className = 'voeux';
+  box.setAttribute('role', 'region');
+  const render = () => {
+    const x = TX[lang] || TX.fr;
+    box.setAttribute('aria-label', x.title.replace(/<[^>]+>/g, ''));
+    box.innerHTML = `<button type="button" class="fermer" aria-label="${x.close}">&times;</button>
+      <p class="eyebrow">${x.eyebrow}</p><h2>${x.title}</h2><p>${x.text}</p>
+      <p class="signe">${x.signe}</p><a class="btn btn-or" href="index.html#devis">${x.cta}</a>`;
+    box.querySelector('.fermer').addEventListener('click', () => {
+      box.remove();
+      try { localStorage.setItem('diallo_voeux_2027', 'ferme'); } catch (e) {}
+    });
+    box.querySelector('a').addEventListener('click', () => box.remove());
+  };
+  render();
+  document.addEventListener('langchange', render);
+  setTimeout(() => document.body.appendChild(box), 1200);
+})();
+
 window.__t = (k) => t(k);
